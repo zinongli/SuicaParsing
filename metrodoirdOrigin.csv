@@ -1,4 +1,4 @@
-operable_with_codes,,,,,,,,,,,,,
+line_code,station_code,name,name_en,line,line_en,oper,oper_en,unknown,lat,lon,station_id,oper_id,line_id
 0,1,端末試験用 V2,Tanmatsushiken-yōV2,試験,Shiken,試験,Test,,,,1,74,251
 0,2,端末試験用 V2-01,Tanmatsushiken-yōV2-01,試験,Shiken,試験,Test,,,,2,74,251
 0,3,端末試験用 V2-02,Tanmatsushiken-yōV2-02,試験,Shiken,試験,Test,,,,3,74,251
@@ -5577,7 +5577,6 @@ operable_with_codes,,,,,,,,,,,,,
 239,44,伊勢若松,IseWakamatsu,名古屋,Nagoya,近畿日本鉄道,Kintetsu,,34.869152,136.616318,192300,3,17
 239,46,千代崎,Chiyozaki,名古屋,Nagoya,近畿日本鉄道,Kintetsu,,34.854351,136.607925,192302,3,17
 239,48,白子,Shirako,名古屋,Nagoya,近畿日本鉄道,Kintetsu,,34.834049,136.589584,192304,3,17
-239,48,白子,Shirako,名古屋,Nagoya,近畿日本鉄道,Kintetsu,,34.834049,136.589584,192304,3,17
 239,49,鼓ヶ浦,Tsudzumigaura,名古屋,Nagoya,近畿日本鉄道,Kintetsu,,34.826012,136.581207,192305,3,17
 239,51,磯山,Isoyama,名古屋,Nagoya,近畿日本鉄道,Kintetsu,,34.812428,136.568542,192307,3,17
 239,53,千里,Senri,名古屋,Nagoya,近畿日本鉄道,Kintetsu,,34.798561,136.556335,192309,3,17
@@ -5910,4 +5909,3 @@ operable_with_codes,,,,,,,,,,,,,
 255,201,京コンピュータ前,Computer before Kyoto,ポートアイランド,Port Island,神戸新交通,Kobe New Transit,,34.654846,135.221725,196553,42,125
 255,201,ポートアイランド南,South Port Island,ポートアイランド,Port Island,神戸新交通,Kobe New Transit,,,,196553,42,125
 255,203,神戸空港,Kobekūkō,ポートアイランド,Port Island,神戸新交通,Kobe New Transit,,34.637196,135.228958,196555,42,125
-line_code,station_code,name,name_en,line,line_en,oper,oper_en,name_short_en,lat,lon,id,oper_id,line_id

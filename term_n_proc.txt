@@ -30,7 +30,6 @@
 #define TERMINAL_POS                      0xC7
 #define TERMINAL_VENDING_MACHINE          0xC8
 
-
 #define PROCESSING_AUTO_GATE_FARE               0x01
 #define PROCESSING_TOP_UP                       0x02
 #define PROCESSING_TICKET_PURCHASE              0x03
