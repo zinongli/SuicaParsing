@@ -3254,7 +3254,6 @@ line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0x94,0x01,大阪難波,Ōsakananba,阪神なんば,HanshinNanba,阪神電気鉄道,Hanshin Electric Railway
 0x94,0x03,南部市場,Nanbuichiba,金沢シーサイド,Kanazawa Seaside,横浜新都市交通,Yokohama New Transit
 0x94,0x03,桜川,Sakuragawa,阪神なんば,HanshinNanba,阪神電気鉄道,Hanshin Electric Railway
-0x94,0x04,ドーム前,Dome,阪神なんば,HanshinNanba,阪神電気鉄道,Hanshin Electric Railway
 0x94,0x04,桜川,Sakuragawa,阪神なんば,HanshinNanba,阪神電気鉄道,Hanshin Electric Railway
 0x94,0x04,ドーム前,Dome,阪神なんば,HanshinNanba,阪神電気鉄道,Hanshin Electric Railway
 0x94,0x05,鳥浜,Torihama,金沢シーサイド,Kanazawa Seaside,横浜新都市交通,Yokohama New Transit
@@ -4320,9 +4319,7 @@ line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0xBE,0x1B,西武園,Seibuen,西武園,Seibuen,西武鉄道,Seibu Railway
 0xBE,0x1D,白島,Hakushima,アストラムライン,Astram,広島高速交通,Hiroshima Rapid Transit
 0xBE,0x1F,牛田,Ushida,アストラムライン,Astram,広島高速交通,Hiroshima Rapid Transit
-0xBE,0x21,不動院前,Fudōinmae,アストラムライン,Astram,広島,Hiroshima
 0xBE,0x21,不動院前,Fudōinmae,アストラムライン,Astram,広島高速交通,Hiroshima Rapid Transit
-0xBE,0x23,祇園新橋北,Gionshinbashikita,アストラム,Asutoramu,広島高速交通,Hiroshima Rapid Transit
 0xBE,0x23,祇園新橋北,Gionshinbashikita,アストラムライン,Astram,広島高速交通,Hiroshima Rapid Transit
 0xBE,0x25,西原,Nishihara,アストラムライン,Astram,広島高速交通,Hiroshima Rapid Transit
 0xBE,0x27,中筋,Nakasuji,アストラムライン,Astram,広島高速交通,Hiroshima Rapid Transit
@@ -4371,7 +4368,6 @@ line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0xC1,0x0D,大江,Ōe,宮福,Miyafuku,北近畿タンゴ鉄道,Kitakinki Tango Railway
 0xC2,0x01,武蔵境,Musashisakai,多摩川,Tamagawa,西武鉄道,Seibu Railway
 0xC2,0x01,貝塚,Kaidzuka,水間,Mizuma,水間鉄道,Mizuma Railway
-0xC2,0x01,貝塚,Kaidzuka,水間,Mizuma,水間鉄道,Mizuma Railway
 0xC2,0x02,新小金井,Shinkoganei,多摩川,Tamagawa,西武鉄道,Seibu Railway
 0xC2,0x04,多磨,Tama,多摩川,Tamagawa,西武鉄道,Seibu Railway
 0xC2,0x05,白糸台,Shiraitodai,多摩川,Tamagawa,西武鉄道,Seibu Railway
@@ -4386,7 +4382,6 @@ line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0xC2,0x11,三ツ松,Mitsumatsu,水間,Mizuma,水間鉄道,Mizuma Railway
 0xC2,0x13,三ヶ山口,Yamaguchi three months,水間,Mizuma,水間鉄道,Mizuma Railway
 0xC2,0x15,水間観音,Mizumakannon,水間,Mizuma,水間鉄道,Mizuma Railway
-0xC2,0x15,水間,Mizuma,水間,Mizuma,水間鉄道,Mizuma Railway
 0xC3,0x01,高松築港,Takamatsuchikkō,琴平,Kotohira,高松琴平電気鉄道,Takamatsu Kotohira Electric Railway
 0xC3,0x03,片原町,Kataharachō,琴平,Kotohira,高松琴平電気鉄道,Takamatsu Kotohira Electric Railway
 0xC3,0x05,瓦町,Kawaramachi,琴平,Kotohira,高松琴平電気鉄道,Takamatsu Kotohira Electric Railway
@@ -5316,7 +5311,6 @@ line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0xE7,0x03,室見,Muromi,1号,#1,福岡市交通局,Fukuoka Subway
 0xE7,0x04,池袋駅,Ikebukuro-eki,13号線副都心,#13 Fukutoshin,東京地下鉄,Tokyo Metro
 0xE7,0x04,鶴橋,Tsuruhashi,大阪,Ōsaka,近畿日本鉄道,Kintetsu
-0xE7,0x05,藤崎,Fujisaki,空港,Kūkō,福岡市交通局,Fukuoka Subway
 0xE7,0x05,藤崎,Fujisaki,1号,#1,福岡市交通局,Fukuoka Subway
 0xE7,0x06,雑司が谷,Zōshigaya,13号線副都心,#13 Fukutoshin,東京地下鉄,Tokyo Metro
 0xE7,0x06,今里,Imazato,大阪,Ōsaka,近畿日本鉄道,Kintetsu
