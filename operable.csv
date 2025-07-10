@@ -3635,7 +3635,6 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0xD6,0x07,羽田空港,Hanedakūkō,空港,Kūkō,京浜急行電鉄,Keikyu
 0,0xD6,0x07,羽田空港,Hanedakūkō,空港,Kūkō,京浜急行電鉄,Keikyu
 0,0xD6,0x07,羽田空港国内線ターミナル,Haneda Airport Domestic Terminal,空港,Kūkō,京浜急行電鉄,Keikyu
-0,0xD6,0x07,羽田空港,Hanedakūkō,空港,Kūkō,京浜急行,Keihin Electric Express Railway
 0,0xD6,0x07,羽田空港,Hanedakūkō,空港,Kūkō,京浜急行電鉄,Keikyu
 0,0xD7,0x01,京急川崎,Keikyūkawasaki,大師,Daishi,京浜急行電鉄,Keikyu
 0,0xD7,0x02,港町,Minatochō,大師,Daishi,京浜急行電鉄,Keikyu
