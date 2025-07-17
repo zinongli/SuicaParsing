@@ -54,7 +54,6 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x01,0x47,清水,Shimizu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
 0,0x01,0x49,草薙,Kusanagi,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
 0,0x01,0x4B,東静岡,Higashishizuoka,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x4B,東静岡,Higashishizuoka,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
 0,0x01,0x4C,静岡,Shizuoka,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
 0,0x01,0x4E,安倍川,Abekawa,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
 0,0x01,0x4F,用宗,Mochimune,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
