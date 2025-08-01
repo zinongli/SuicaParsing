@@ -46,3 +46,6 @@ general notes
 1,cd,2,豊橋鉄道,渥美,新豊橋
 1,cd,1e,豊橋鉄道,渥美,三河田原
 
+
+OKIKA travel history:
+service 028F is equivalent to 090F in other cards
