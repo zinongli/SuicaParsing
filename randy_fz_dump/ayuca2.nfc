@@ -1,0 +1,110 @@
+Filetype: Flipper NFC device
+Version: 4
+# Device type can be ISO14443-3A, ISO14443-3B, ISO14443-4A, ISO14443-4B, ISO15693-3, FeliCa, NTAG/Ultralight, Mifare Classic, Mifare Plus, Mifare DESFire, SLIX, ST25TB
+Device type: FeliCa
+# UID is common for all formats
+UID: 01 12 04 12 F8 1B 56 08
+# FeliCa specific data
+Data format version: 2
+Manufacture id: 01 12 04 12 F8 1B 56 08
+Manufacture parameter: 01 36 42 82 47 45 9A FF
+IC Type: FeliCa Standard RC-S, Japan Transit IC
+
+# Felica Standard specific data
+Area found: 7
+Area 000: | Code 0000 | Services #000-#000 |
+Area 001: | Code 8000 | Services #000-#000 |
+Area 002: | Code 8040 | Services #000-#004 |
+Area 003: | Code 8840 | Services #005-#007 |
+Area 004: | Code 8980 | Services #008-#00A |
+Area 005: | Code 8AC0 | Services #00B-#00C |
+Area 006: | Code 9240 | Services #00D-#00F |
+
+Service found: 16
+Service 000: | Code 8048 | Attrib. 08 | Private | Random | Read/Write |
+Service 001: | Code 804A | Attrib. 0A | Private | Random | Read Only  |
+Service 002: | Code 804B | Attrib. 0B | Public  | Random | Read Only  |
+Service 003: | Code 8088 | Attrib. 08 | Private | Random | Read/Write |
+Service 004: | Code 808A | Attrib. 0A | Private | Random | Read Only  |
+Service 005: | Code 8848 | Attrib. 08 | Private | Random | Read/Write |
+Service 006: | Code 884A | Attrib. 0A | Private | Random | Read Only  |
+Service 007: | Code 884B | Attrib. 0B | Public  | Random | Read Only  |
+Service 008: | Code 898C | Attrib. 0C | Private | Random | Read/Write |
+Service 009: | Code 898E | Attrib. 0E | Private | Random | Read Only  |
+Service 00A: | Code 898F | Attrib. 0F | Public  | Random | Read Only  |
+Service 00B: | Code 8AC8 | Attrib. 08 | Private | Random | Read/Write |
+Service 00C: | Code 8ACA | Attrib. 0A | Private | Random | Read Only  |
+Service 00D: | Code 9248 | Attrib. 08 | Private | Random | Read/Write |
+Service 00E: | Code 924A | Attrib. 0A | Private | Random | Read Only  |
+Service 00F: | Code 924B | Attrib. 0B | Public  | Random | Read Only  |
+
+Directory Tree: 
++++ ... are public services
+||| ... are private services
+- AREA_0000/
+|- AREA_0200/
+| |- AREA_0201/
+| | |- serv_8048
+| | |- serv_804A
++ + +- serv_804B
+| | |- serv_8088
+| | |- serv_808A
+| |- AREA_0221/
+| | |- serv_8848
+| | |- serv_884A
++ + +- serv_884B
+| |- AREA_0226/
+| | |- serv_898C
+| | |- serv_898E
++ + +- serv_898F
+| |- AREA_022B/
+| | |- serv_8AC8
+| | |- serv_8ACA
+| |- AREA_0249/
+| | |- serv_9248
+| | |- serv_924A
++ + +- serv_924B
+
+Public blocks read: 42
+Block 0000: | Service code 804B | Block index 00 | Data: 0D 83 00 01 E0 00 00 10 00 00 00 00 32 80 C0 00 |
+Block 0001: | Service code 804B | Block index 01 | Data: 32 AD 18 D3 01 00 00 00 00 01 00 00 00 00 00 00 |
+Block 0002: | Service code 884B | Block index 00 | Data: 00 00 00 00 00 00 00 00 00 01 00 32 AD 46 90 00 |
+Block 0003: | Service code 884B | Block index 01 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0004: | Service code 884B | Block index 02 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0005: | Service code 898F | Block index 00 | Data: 32 AD 46 90 00 6E 00 D3 7B 09 C4 00 00 00 00 00 |
+Block 0006: | Service code 898F | Block index 01 | Data: 32 AD 46 70 00 6E 00 D3 7A 09 C4 09 C4 00 00 00 |
+Block 0007: | Service code 898F | Block index 02 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0008: | Service code 898F | Block index 03 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0009: | Service code 898F | Block index 04 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000A: | Service code 898F | Block index 05 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000B: | Service code 898F | Block index 06 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000C: | Service code 898F | Block index 07 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000D: | Service code 898F | Block index 08 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000E: | Service code 898F | Block index 09 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000F: | Service code 898F | Block index 0A | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0010: | Service code 898F | Block index 0B | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0011: | Service code 898F | Block index 0C | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0012: | Service code 898F | Block index 0D | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0013: | Service code 898F | Block index 0E | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0014: | Service code 898F | Block index 0F | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0015: | Service code 898F | Block index 10 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0016: | Service code 898F | Block index 11 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0017: | Service code 898F | Block index 12 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0018: | Service code 898F | Block index 13 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0019: | Service code 924B | Block index 00 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 001A: | Service code 924B | Block index 01 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 001B: | Service code 924B | Block index 02 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 001C: | Service code 924B | Block index 03 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 001D: | Service code 924B | Block index 04 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 001E: | Service code 924B | Block index 05 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 001F: | Service code 924B | Block index 06 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0020: | Service code 924B | Block index 07 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0021: | Service code 924B | Block index 08 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0022: | Service code 924B | Block index 09 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0023: | Service code 924B | Block index 0A | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0024: | Service code 924B | Block index 0B | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0025: | Service code 924B | Block index 0C | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0026: | Service code 924B | Block index 0D | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0027: | Service code 924B | Block index 0E | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0028: | Service code 924B | Block index 0F | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0029: | Service code 924B | Block index 10 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |

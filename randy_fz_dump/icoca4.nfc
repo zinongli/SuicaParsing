@@ -1,0 +1,154 @@
+Filetype: Flipper NFC device
+Version: 4
+# Device type can be ISO14443-3A, ISO14443-3B, ISO14443-4A, ISO14443-4B, ISO15693-3, FeliCa, NTAG/Ultralight, Mifare Classic, Mifare Plus, Mifare DESFire, SLIX, ST25TB
+Device type: FeliCa
+# UID is common for all formats
+UID: 01 01 02 12 44 22 6E 11
+# FeliCa specific data
+Data format version: 2
+Manufacture id: 01 01 02 12 44 22 6E 11
+Manufacture parameter: 01 36 42 82 47 45 9A FF
+IC Type: FeliCa Standard RC-S, Japan Transit IC
+
+# Felica Standard specific data
+Area found: 10
+Area 000: | Code 0000 | Services #000-#000 |
+Area 001: | Code 0040 | Services #000-#003 |
+Area 002: | Code 00C0 | Services #004-#00B |
+Area 003: | Code 0800 | Services #00C-#018 |
+Area 004: | Code 0FC0 | Services #019-#000 |
+Area 005: | Code 1000 | Services #019-#024 |
+Area 006: | Code 17C0 | Services #025-#000 |
+Area 007: | Code 1A40 | Services #025-#028 |
+Area 008: | Code 8000 | Services #029-#000 |
+Area 009: | Code 9600 | Services #029-#02A |
+
+Service found: 43
+Service 000: | Code 0048 | Attrib. 08 | Private | Random | Read/Write |
+Service 001: | Code 004A | Attrib. 0A | Private | Random | Read Only  |
+Service 002: | Code 0088 | Attrib. 08 | Private | Random | Read/Write |
+Service 003: | Code 008B | Attrib. 0B | Public  | Random | Read Only  |
+Service 004: | Code 00C8 | Attrib. 08 | Private | Random | Read/Write |
+Service 005: | Code 00CA | Attrib. 0A | Private | Random | Read Only  |
+Service 006: | Code 00CC | Attrib. 0C | Private | Random | Read/Write |
+Service 007: | Code 00CE | Attrib. 0E | Private | Random | Read Only  |
+Service 008: | Code 00D0 | Attrib. 10 | Private | Purse  | Direct     |
+Service 009: | Code 00D2 | Attrib. 12 | Private | Purse  | Cashback   |
+Service 00A: | Code 00D4 | Attrib. 14 | Private | Purse  | Decrement  |
+Service 00B: | Code 00D6 | Attrib. 16 | Private | Purse  | Read Only  |
+Service 00C: | Code 0810 | Attrib. 10 | Private | Purse  | Direct     |
+Service 00D: | Code 0812 | Attrib. 12 | Private | Purse  | Cashback   |
+Service 00E: | Code 0816 | Attrib. 16 | Private | Purse  | Read Only  |
+Service 00F: | Code 0850 | Attrib. 10 | Private | Purse  | Direct     |
+Service 010: | Code 0852 | Attrib. 12 | Private | Purse  | Cashback   |
+Service 011: | Code 0856 | Attrib. 16 | Private | Purse  | Read Only  |
+Service 012: | Code 0890 | Attrib. 10 | Private | Purse  | Direct     |
+Service 013: | Code 0892 | Attrib. 12 | Private | Purse  | Cashback   |
+Service 014: | Code 0896 | Attrib. 16 | Private | Purse  | Read Only  |
+Service 015: | Code 08C8 | Attrib. 08 | Private | Random | Read/Write |
+Service 016: | Code 08CA | Attrib. 0A | Private | Random | Read Only  |
+Service 017: | Code 090C | Attrib. 0C | Private | Random | Read/Write |
+Service 018: | Code 090F | Attrib. 0F | Public  | Random | Read Only  |
+Service 019: | Code 1008 | Attrib. 08 | Private | Random | Read/Write |
+Service 01A: | Code 100A | Attrib. 0A | Private | Random | Read Only  |
+Service 01B: | Code 1048 | Attrib. 08 | Private | Random | Read/Write |
+Service 01C: | Code 104A | Attrib. 0A | Private | Random | Read Only  |
+Service 01D: | Code 108C | Attrib. 0C | Private | Random | Read/Write |
+Service 01E: | Code 108F | Attrib. 0F | Public  | Random | Read Only  |
+Service 01F: | Code 10C8 | Attrib. 08 | Private | Random | Read/Write |
+Service 020: | Code 10CB | Attrib. 0B | Public  | Random | Read Only  |
+Service 021: | Code 1108 | Attrib. 08 | Private | Random | Read/Write |
+Service 022: | Code 110A | Attrib. 0A | Private | Random | Read Only  |
+Service 023: | Code 1148 | Attrib. 08 | Private | Random | Read/Write |
+Service 024: | Code 114A | Attrib. 0A | Private | Random | Read Only  |
+Service 025: | Code 1A48 | Attrib. 08 | Private | Random | Read/Write |
+Service 026: | Code 1A4A | Attrib. 0A | Private | Random | Read Only  |
+Service 027: | Code 1A88 | Attrib. 08 | Private | Random | Read/Write |
+Service 028: | Code 1A8A | Attrib. 0A | Private | Random | Read Only  |
+Service 029: | Code 9608 | Attrib. 08 | Private | Random | Read/Write |
+Service 02A: | Code 960A | Attrib. 0A | Private | Random | Read Only  |
+
+Directory Tree: 
++++ ... are public services
+||| ... are private services
+- AREA_0000/
+|- AREA_0001/
+| |- serv_0048
+| |- serv_004A
+| |- serv_0088
++ +- serv_008B
+|- AREA_0003/
+| |- serv_00C8
+| |- serv_00CA
+| |- serv_00CC
+| |- serv_00CE
+| |- serv_00D0
+| |- serv_00D2
+| |- serv_00D4
+| |- serv_00D6
+|- AREA_0020/
+| |- serv_0810
+| |- serv_0812
+| |- serv_0816
+| |- serv_0850
+| |- serv_0852
+| |- serv_0856
+| |- serv_0890
+| |- serv_0892
+| |- serv_0896
+| |- serv_08C8
+| |- serv_08CA
+| |- serv_090C
++ +- serv_090F
+|- AREA_003F/
+| |- AREA_0040/
+| | |- serv_1008
+| | |- serv_100A
+| | |- serv_1048
+| | |- serv_104A
+| | |- serv_108C
++ + +- serv_108F
+| | |- serv_10C8
++ + +- serv_10CB
+| | |- serv_1108
+| | |- serv_110A
+| | |- serv_1148
+| | |- serv_114A
+| |- AREA_005F/
+| | |- AREA_0069/
+| | | |- serv_1A48
+| | | |- serv_1A4A
+| | | |- serv_1A88
+| | | |- serv_1A8A
+| | |- AREA_0200/
+| | | |- AREA_0258/
+| | | | |- serv_9608
+| | | | |- serv_960A
+
+Public blocks read: 26
+Block 0000: | Service code 008B | Block index 00 | Data: 00 00 00 00 00 00 00 00 30 00 00 00 00 00 00 07 |
+Block 0001: | Service code 090F | Block index 00 | Data: 16 01 00 02 30 A4 5C 03 5B 04 00 00 00 00 07 00 |
+Block 0002: | Service code 090F | Block index 01 | Data: 03 02 00 00 30 A4 5B 04 00 00 AA 00 00 00 06 00 |
+Block 0003: | Service code 090F | Block index 02 | Data: 16 01 00 02 30 A2 C5 58 C5 50 32 00 00 00 04 A0 |
+Block 0004: | Service code 090F | Block index 03 | Data: 05 0D 00 0F 30 A2 0E 09 01 0E 0E 01 00 00 02 A0 |
+Block 0005: | Service code 090F | Block index 04 | Data: 08 07 00 00 30 9D 01 E8 00 00 F4 01 00 00 01 00 |
+Block 0006: | Service code 090F | Block index 05 | Data: 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0007: | Service code 090F | Block index 06 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0008: | Service code 090F | Block index 07 | Data: 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0009: | Service code 090F | Block index 08 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000A: | Service code 090F | Block index 09 | Data: 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000B: | Service code 090F | Block index 0A | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000C: | Service code 090F | Block index 0B | Data: 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000D: | Service code 090F | Block index 0C | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000E: | Service code 090F | Block index 0D | Data: 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000F: | Service code 090F | Block index 0E | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0010: | Service code 090F | Block index 0F | Data: 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0011: | Service code 090F | Block index 10 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0012: | Service code 090F | Block index 11 | Data: 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0013: | Service code 090F | Block index 12 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0014: | Service code 090F | Block index 13 | Data: 00 00 00 80 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0015: | Service code 108F | Block index 00 | Data: 20 00 5B 04 01 01 30 A4 19 41 AA 00 00 00 00 00 |
+Block 0016: | Service code 108F | Block index 01 | Data: A0 00 5C 03 01 12 30 A4 19 28 00 00 00 00 00 00 |
+Block 0017: | Service code 108F | Block index 02 | Data: 20 00 C5 50 00 04 30 A2 13 28 DC 00 00 00 00 00 |
+Block 0018: | Service code 10CB | Block index 00 | Data: 5C 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0019: | Service code 10CB | Block index 01 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 80 C0 00 00 |
