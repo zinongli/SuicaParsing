@@ -1,0 +1,12 @@
+Filetype: Flipper NFC device
+Version: 4
+# Device type can be ISO14443-3A, ISO14443-3B, ISO14443-4A, ISO14443-4B, ISO15693-3, FeliCa, NTAG/Ultralight, Mifare Classic, Mifare Plus, Mifare DESFire, SLIX, ST25TB
+Device type: FeliCa
+# UID is common for all formats
+UID: 01 12 04 12 F8 1B 56 08
+# FeliCa specific data
+Data format version: 2
+Manufacture id: 01 12 04 12 F8 1B 56 08
+Manufacture parameter: 01 36 42 82 47 45 9A FF
+IC Type: Unknown IC Type
+

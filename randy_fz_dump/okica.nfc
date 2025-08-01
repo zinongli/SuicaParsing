@@ -1,0 +1,118 @@
+Filetype: Flipper NFC device
+Version: 4
+# Device type can be ISO14443-3A, ISO14443-3B, ISO14443-4A, ISO14443-4B, ISO15693-3, FeliCa, NTAG/Ultralight, Mifare Classic, Mifare Plus, Mifare DESFire, SLIX, ST25TB
+Device type: FeliCa
+# UID is common for all formats
+UID: 01 16 02 00 5B 21 68 16
+# FeliCa specific data
+Data format version: 2
+Manufacture id: 01 16 02 00 5B 21 68 16
+Manufacture parameter: 01 20 22 04 27 67 4E FF
+IC Type: FeliCa Standard RC-S962
+
+# Felica Standard specific data
+Area found: 8
+Area 000: | Code 0000 | Services #000-#000 |
+Area 001: | Code 0100 | Services #000-#000 |
+Area 002: | Code 0140 | Services #000-#003 |
+Area 003: | Code 0200 | Services #004-#009 |
+Area 004: | Code 0300 | Services #00A-#013 |
+Area 005: | Code 0500 | Services #014-#019 |
+Area 006: | Code 0600 | Services #01A-#01B |
+Area 007: | Code 1000 | Services #01C-#000 |
+
+Service found: 28
+Service 000: | Code 0148 | Attrib. 08 | Private | Writable  |
+Service 001: | Code 014A | Attrib. 0A | Private | Read-only |
+Service 002: | Code 0188 | Attrib. 08 | Private | Writable  |
+Service 003: | Code 018A | Attrib. 0A | Private | Read-only |
+Service 004: | Code 0210 | Attrib. 10 | Private | Writable  |
+Service 005: | Code 0216 | Attrib. 16 | Private | Read-only |
+Service 006: | Code 0248 | Attrib. 08 | Private | Writable  |
+Service 007: | Code 024A | Attrib. 0A | Private | Read-only |
+Service 008: | Code 028C | Attrib. 0C | Private | Writable  |
+Service 009: | Code 028F | Attrib. 0F | Public  | Read-only |
+Service 00A: | Code 0308 | Attrib. 08 | Private | Writable  |
+Service 00B: | Code 030A | Attrib. 0A | Private | Read-only |
+Service 00C: | Code 0348 | Attrib. 08 | Private | Writable  |
+Service 00D: | Code 034A | Attrib. 0A | Private | Read-only |
+Service 00E: | Code 0408 | Attrib. 08 | Private | Writable  |
+Service 00F: | Code 040A | Attrib. 0A | Private | Read-only |
+Service 010: | Code 0448 | Attrib. 08 | Private | Writable  |
+Service 011: | Code 044A | Attrib. 0A | Private | Read-only |
+Service 012: | Code 0488 | Attrib. 08 | Private | Writable  |
+Service 013: | Code 048A | Attrib. 0A | Private | Read-only |
+Service 014: | Code 050C | Attrib. 0C | Private | Writable  |
+Service 015: | Code 050F | Attrib. 0F | Public  | Read-only |
+Service 016: | Code 0548 | Attrib. 08 | Private | Writable  |
+Service 017: | Code 054A | Attrib. 0A | Private | Read-only |
+Service 018: | Code 0588 | Attrib. 08 | Private | Writable  |
+Service 019: | Code 058A | Attrib. 0A | Private | Read-only |
+Service 01A: | Code 0608 | Attrib. 08 | Private | Writable  |
+Service 01B: | Code 060B | Attrib. 0B | Public  | Read-only |
+
+Directory Tree: 
++++ ... are public services
+||| ... are private services
+- AREA_0000/
+|- AREA_0004/
+| |- AREA_0005/
+| | |- serv_0148
+| | |- serv_014A
+| | |- serv_0188
+| | |- serv_018A
+| |- AREA_0008/
+| | |- serv_0210
+| | |- serv_0216
+| | |- serv_0248
+| | |- serv_024A
+| | |- serv_028C
++ + +- serv_028F
+| |- AREA_000C/
+| | |- serv_0308
+| | |- serv_030A
+| | |- serv_0348
+| | |- serv_034A
+| | |- serv_0408
+| | |- serv_040A
+| | |- serv_0448
+| | |- serv_044A
+| | |- serv_0488
+| | |- serv_048A
+| |- AREA_0014/
+| | |- serv_050C
++ + +- serv_050F
+| | |- serv_0548
+| | |- serv_054A
+| | |- serv_0588
+| | |- serv_058A
+| |- AREA_0018/
+| | |- serv_0608
++ + +- serv_060B
+
+Public blocks read: 25
+Block 0000: | Service code 028F | Block index 00 | Data: 08 07 00 00 31 3A 00 00 00 00 F4 01 00 00 01 00 |
+Block 0001: | Service code 028F | Block index 01 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0002: | Service code 028F | Block index 02 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0003: | Service code 028F | Block index 03 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0004: | Service code 028F | Block index 04 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0005: | Service code 028F | Block index 05 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0006: | Service code 028F | Block index 06 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0007: | Service code 028F | Block index 07 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0008: | Service code 028F | Block index 08 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0009: | Service code 028F | Block index 09 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000A: | Service code 028F | Block index 0A | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000B: | Service code 028F | Block index 0B | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000C: | Service code 028F | Block index 0C | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000D: | Service code 028F | Block index 0D | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000E: | Service code 028F | Block index 0E | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 000F: | Service code 028F | Block index 0F | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0010: | Service code 028F | Block index 10 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0011: | Service code 028F | Block index 11 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0012: | Service code 028F | Block index 12 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0013: | Service code 028F | Block index 13 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0014: | Service code 050F | Block index 00 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0015: | Service code 050F | Block index 01 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0016: | Service code 050F | Block index 02 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0017: | Service code 060B | Block index 00 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
+Block 0018: | Service code 060B | Block index 01 | Data: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |
