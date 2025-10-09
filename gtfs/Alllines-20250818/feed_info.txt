@@ -1,0 +1,2 @@
+﻿feed_publisher_name,feed_publisher_url,feed_contact_url,feed_contact_email,feed_lang,feed_start_date,feed_end_date,feed_version
+函館市企業局,http://www.city.hakodate.hokkaido.jp/bunya/hakodateshiden/,http://www.city.hakodate.hokkaido.jp/bunya/hakodateshiden/,sonosujiya@gmail.com,ja,20250818,20260817,20250818_2025年08月18日（●8月18日～・通常ダイヤ） その筋屋 2.100 ●ODPT基本ライセンス(https://developer.odpt.org/terms/data_basic_license.html)

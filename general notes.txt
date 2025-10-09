@@ -49,3 +49,42 @@ general notes
 
 OKIKA travel history:
 service 028F is equivalent to 090F in other cards
+
+
+
+
+
+GetSystemStatus:
+command: 0C 38 IDm (index system by first nibble) 00 03 (this system code doesn't actually matter)
+response: 10 39 IDm SF1 SF2 Flag1 DataSize Data
+
+DataSize Data from suicas:
+system 0 / 0003: 02 FF 01
+system 1 / FE00: 02 FC 00
+system 2 / 867A: 02 FC 00
+
+
+mobile suica
+system 0003 service 188B
+
+00 | Data: E5 29 34 4D DC E6 E4 D4 | 03 29 8B 07 8F BE CB FF |
+01 | Data: 4F E8 C5 79 8F BE CB FF | 01 39 34 4D DE C7 E6 F5 |
+02 | Data: 01 39 34 4D DE C7 E6 F5 | 01 16 8B 86 8F BE CB FF |
+03 | Data: 01 16 8B 86 8F BE CB FF | 01 39 34 4D DE C7 E6 F5 |
+04 | Data: 01 39 34 4D 94 82 EE FA | 23 57 8A 06 BA 28 CB FF |
+05 | Data: 01 16 8B 86 8F BE CB FF | 01 39 34 4D DE C7 E6 F5 |
+
+E5 29 34 4D DC E6 E4 D4 | 
+03 29 8B 07 8F BE CB FF |
+4F E8 C5 79 8F BE CB FF | 
+01 39 34 4D 94 82 EE FA | 
+23 57 8A 06 BA 28 CB FF |
+01 16 8B 86 8F BE CB FF | PMm
+01 39 34 4D DE C7 E6 F5 | IDm
+
+
+GTFS 
+
+https://www.geospatial.jp/
+API
+eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJqdGkiOiJ0clgyYTFodDJCYmpIUHRDa2JTM0JEeHh6YWstMzd4eGZoVEJ4RDNlU2VzY0xaY3JZbEtybmdyTlZJaU1BYXBRRUdmcTlhX2FXNEtGYVd6aCIsImlhdCI6MTc2MDAwNjQ4MX0.dNR2gdvzOL2nDPt1u4-PE8Jr196bbox0jqQeWfgkANk

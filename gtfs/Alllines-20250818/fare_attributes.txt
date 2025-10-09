@@ -1,0 +1,5 @@
+﻿agency_id,fare_id,price,currency_type,payment_method,transfers,transfer_duration
+9000020012025,0-210_01,210,JPY,0,1,
+9000020012025,0-230_01,230,JPY,0,1,
+9000020012025,0-250_01,250,JPY,0,1,
+9000020012025,0-260_01,260,JPY,0,1,
