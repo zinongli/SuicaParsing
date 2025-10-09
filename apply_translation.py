@@ -4,12 +4,12 @@ import pandas as pd
 from pathlib import Path
 
 def main():
-    ap = argparse.ArgumentParser(description="Apply EN translations to fullStationCode.csv")
-    ap.add_argument("--full", default="fullStationCode.csv",
-                    help="Path to fullStationCode.csv")
+    ap = argparse.ArgumentParser(description="Apply EN translations to operable.csv")
+    ap.add_argument("--full", default="operable.csv",
+                    help="Path to operable.csv")
     ap.add_argument("--translations", default="translations.csv",
                     help="Path to translations.csv")
-    ap.add_argument("--out", default="fullStationCode.csv",
+    ap.add_argument("--out", default="operable.csv",
                     help="Output CSV path")
     ap.add_argument("--strip", action="store_true",
                     help="Strip whitespace before matching (optional)")
@@ -21,10 +21,9 @@ def main():
 
     # Basic column checks
     for col in ["region_code","line_code","station_code","name","name_en",
-                "line","line_en","oper","oper_en","lat","lon",
-                "station_id","oper_id","line_id"]:
+                "line","line_en","oper","oper_en"]:
         if col not in full.columns:
-            raise ValueError(f"fullStationCode.csv missing column: {col}")
+            raise ValueError(f"operable.csv missing column: {col}")
     for col in ["trans_id","lang","translation"]:
         if col not in trans.columns:
             raise ValueError(f"translations.csv missing column: {col}")
@@ -45,7 +44,7 @@ def main():
         key = row.trans_id
         value = row.translation
 
-        # 3) Scan entire fullStationCode for matches on 'name'
+        # 3) Scan entire operable for matches on 'name'
         mask = (full["name"] == key)
         changed = int(mask.sum())
         if changed > 0:
