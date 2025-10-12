@@ -47,6 +47,10 @@ general notes
 1,cd,1e,豊橋鉄道,渥美,三河田原
 
 
+0,0x0A,0x67,広島,Hiroshima,山陽本,Sanyōhon,西日本旅客鉄道,JR West
+0,0x0A,0x68,横川,Yokokawa,山陽本,Sanyōhon,西日本旅客鉄道,JR West
+这俩站中间有一个新白岛站R02呢 怎么没了？？ 2015年就开了不应该啊
+
 OKIKA travel history:
 service 028F is equivalent to 090F in other cards
 

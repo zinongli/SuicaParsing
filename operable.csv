@@ -6,168 +6,169 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x00,0x05,端末試験用 V3-01-2,Tanmatsushiken-yōV3-01-2,試験,Shiken,試験,Test
 0,0x00,0x06,端末試験用 V4-01,Tanmatsushiken-yōV4-01,試験,Shiken,試験,Test
 0,0x00,0x07,端末試験用 V4-01-A,Tanmatsushiken-yōV4-01-A,試験,Shiken,試験,Test
-0,0x01,0x01,東京,Tokyo,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x02,有楽町,Yurakucho,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x03,新橋,Shimbashi,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x04,浜松町,Hamamatsucho,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x06,田町,Tamachi,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x07,品川,Shinagawa,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x08,大井町,Oimachi,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x09,大森,Omori,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x0B,蒲田,Kamata,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x0D,川崎,Kawasaki,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x0E,鶴見,Tsurumi,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x10,新子安,Shin-Koyasu,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x11,東神奈川,Higashi-Kanagawa,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x12,横浜,Yokohama,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x14,保土ヶ谷,Hodogaya,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x15,東戸塚,Higashi-Totsuka,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x16,戸塚,Totsuka,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x18,大船,Ofuna,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x19,藤沢,Fujisawa,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x1A,辻堂,Tsujido,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x1B,茅ヶ崎,Chigasaki,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x1D,平塚,Hiratsuka,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x1E,大磯,Oiso,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x20,二宮,Ninomiya,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x21,国府津,Kozu,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x22,鴨宮,Kamonomiya,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x23,小田原,Odawara,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x25,早川,Hayakawa,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x26,根府川,Nebukawa,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x28,真鶴,Manazuru,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x29,湯河原,Yugawara,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x2B,熱海,Atami,東海道本,Tōkaidōhon,東日本旅客鉄道,JR East
-0,0x01,0x33,函南,Kannami,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x35,三島,Mishima,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x37,沼津,Numazu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x38,片浜,Katahama,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x39,原,Hara,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x3B,東田子の浦,HigashiTagonoura,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x3C,吉原,Yoshiwara,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x3E,富士,Fuji,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x40,富士川,Fujikawa,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x41,新蒲原,Shinkanbara,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x42,蒲原,Kanbara,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x43,由比,Yui,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x45,興津,Okitsu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x47,清水,Shimizu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x49,草薙,Kusanagi,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x4B,東静岡,Higashishizuoka,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x4C,静岡,Shizuoka,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x4E,安倍川,Abekawa,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x4F,用宗,Mochimune,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x51,焼津,Yaidzu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x52,西焼津,Nishiyaidzu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x53,藤枝,Fujieda,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x55,六合,Rikugō,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x56,島田,Shimada,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x58,金谷,Kanaya,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x5A,菊川,Kikukawa,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x5C,掛川,Kakegawa,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x5D,愛野,Aino,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x5E,袋井,Fukuroi,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x60,磐田,Iwata,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x61,豊田町,Toyodachō,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x62,天竜川,Tenryūgawa,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x64,浜松,Hamamatsu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x66,高塚,Takatsuka,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x68,舞阪,Maisaka,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x69,弁天島,Bentenjima,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x6A,新居町,Araimachi,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x6B,鷲津,Washidzu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x6D,新所原,Shinjohara,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x6E,二川,Futagawa,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x70,豊橋,Toyohashi,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x72,西小坂井,Nishikozakai,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x73,愛知御津,Aichimito,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x74,三河大塚,Mikawaōtsuka,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x75,三河三谷,Mikawamiya,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x76,蒲郡,Gamagōri,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x77,三河塩津,Mikawashiotsu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x78,三ヶ根,Sangane,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x79,幸田,Kōda,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x7C,岡崎,Okazaki,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x7D,西岡崎,Nishiokazaki,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x7E,安城,Anjō,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x7F,三河安城,Mikawaanjō,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x80,東刈谷,Higashikariya,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x81,野田新町,Nodashinmachi,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x82,刈谷,Kariya,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x83,逢妻,Aidzuma,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x84,大府,Ōfu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x86,共和,Kyōwa,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x87,南大高,Minamiō-kō,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x88,大高,Ōtaka,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x8A,笠寺,Kasadera,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x8C,熱田,Atsuta,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x8D,金山,Kinzan,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x8E,尾頭橋,Otōbashi,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x90,名古屋,Nagoya,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x92,枇杷島,Biwajima,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x94,清洲,Kiyosu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x96,稲沢,Inazawa,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x99,尾張一宮,Owariichinomiya,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x9B,木曽川,Kisogawa,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x9E,岐阜,Gifu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0x9F,西岐阜,Nishigifu,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0xA1,穂積,Hozumi,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0xA3,大垣,Ōgaki,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0xA6,垂井,Tarui,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0xA8,関ケ原,Sekigahara,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0xAA,柏原,Kashiwabara,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0xAB,近江長岡,Ōminagaoka,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0xAD,醒ヶ井,Samegai,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x01,0xAF,米原,Yonehara,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xB1,彦根,Hikone,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xB2,南彦根,Minamihikone,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xB3,河瀬,Kawase,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xB5,稲枝,Inae,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xB6,能登川,Notogawa,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xB8,安土,Adzuchi,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xBA,近江八幡,Ōmihachiman,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xBC,篠原,Shinohara,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xBE,野洲,Yasu,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xC0,守山,Moriyama,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xC1,栗東,Rittō,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xC2,草津,Kusatsu,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xC3,南草津,Minamikusatsu,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xC5,瀬田,Seta,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xC6,石山,Ishiyama,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xC7,膳所,Zeze,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xC8,大津,Ōtsu,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xCA,山科,Yamashina,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xCC,京都,Kyōto,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xCD,西大路,Nishiōji,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xCF,桂川,Katsuragawa,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xD0,向日町,Mukōmachi,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xD2,長岡京,Nagaokakyō,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xD5,山崎,Yamazaki,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xD6,島本,Shimamoto,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xD8,高槻,Takatsuki,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xDB,摂津富田,Settsutonda,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xDD,茨木,Ibaraki,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xE0,千里丘,Senrioka,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xE1,岸辺,Kishibe,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xE2,吹田,Suita,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xE5,東淀川,Higashiyodogawa,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xE6,新大阪,Shinōsaka,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xE8,大阪,Ōsaka,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xEA,塚本,Tsukamoto,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xEC,尼崎,Amagasaki,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xEE,立花,Rikka,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xEF,甲子園口,Kōshienguchi,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xF1,西宮,Nishinomiya,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xF2,さくら夙川,Sakurashukugawa,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xF3,芦屋,Ashiya,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xF4,甲南山手,Kōnanyamate,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xF6,摂津本山,Settsumotoyama,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xF7,住吉,Sumiyoshi,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xF8,六甲道,Rokkōmichi,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xFA,灘,Nada,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xFB,三ノ宮,Sannomiya,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xFC,元町,Motomachi,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
-0,0x01,0xFD,神戸,Kōbe,東海道本,Tōkaidōhon,西日本旅客鉄道,JR West
+0,0x01,0x01,東京,Tokyo,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x02,有楽町,Yurakucho,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x03,新橋,Shimbashi,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x04,浜松町,Hamamatsucho,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x06,田町,Tamachi,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x07,品川,Shinagawa,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x08,大井町,Oimachi,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x09,大森,Omori,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x0B,蒲田,Kamata,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x0D,川崎,Kawasaki,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x0E,鶴見,Tsurumi,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x10,新子安,Shin-Koyasu,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x11,東神奈川,Higashi-Kanagawa,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x12,横浜,Yokohama,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x14,保土ヶ谷,Hodogaya,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x15,東戸塚,Higashi-Totsuka,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x16,戸塚,Totsuka,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x18,大船,Ofuna,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x19,藤沢,Fujisawa,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x1A,辻堂,Tsujido,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x1B,茅ヶ崎,Chigasaki,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x1D,平塚,Hiratsuka,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x1E,大磯,Oiso,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x20,二宮,Ninomiya,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x21,国府津,Kozu,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x22,鴨宮,Kamonomiya,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x23,小田原,Odawara,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x25,早川,Hayakawa,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x26,根府川,Nebukawa,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x28,真鶴,Manazuru,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x29,湯河原,Yugawara,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x2B,熱海,Atami,東海道本,Tōkaidō Main,東日本旅客鉄道,JR East
+0,0x01,0x33,函南,Kannami,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x35,三島,Mishima,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x37,沼津,Numazu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x38,片浜,Katahama,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x39,原,Hara,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x3B,東田子の浦,HigashiTagonoura,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x3C,吉原,Yoshiwara,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x3E,富士,Fuji,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x40,富士川,Fujikawa,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x41,新蒲原,Shinkanbara,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x42,蒲原,Kanbara,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x43,由比,Yui,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x45,興津,Okitsu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x47,清水,Shimizu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x49,草薙,Kusanagi,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x4B,東静岡,Higashishizuoka,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x4C,静岡,Shizuoka,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x4E,安倍川,Abekawa,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x4F,用宗,Mochimune,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x51,焼津,Yaizu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x52,西焼津,Nishiyaizu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x53,藤枝,Fujieda,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x55,六合,Rikugō,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x56,島田,Shimada,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x58,金谷,Kanaya,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x5A,菊川,Kikukawa,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x5C,掛川,Kakegawa,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x5D,愛野,Aino,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x5E,袋井,Fukuroi,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x60,磐田,Iwata,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x61,豊田町,Toyodachō,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x62,天竜川,Tenryūgawa,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x64,浜松,Hamamatsu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x66,高塚,Takatsuka,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x68,舞阪,Maisaka,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x69,弁天島,Bentenjima,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x6A,新居町,Araimachi,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x6B,鷲津,Washizu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x6D,新所原,Shinjohara,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x6E,二川,Futagawa,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x70,豊橋,Toyohashi,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x72,西小坂井,Nishikozakai,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x73,愛知御津,Aichimito,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x74,三河大塚,Mikawaōtsuka,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x75,三河三谷,Mikawamiya,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x76,蒲郡,Gamagōri,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x77,三河塩津,Mikawashiotsu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x78,三ヶ根,Sangane,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x79,幸田,Kōda,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x7C,岡崎,Okazaki,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x7D,西岡崎,Nishiokazaki,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x7E,安城,Anjō,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x7F,三河安城,Mikawaanjō,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x80,東刈谷,Higashikariya,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x81,野田新町,Nodashinmachi,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x82,刈谷,Kariya,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x83,逢妻,Aizuma,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x84,大府,Ōfu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x86,共和,Kyōwa,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x87,南大高,Minamiō-kō,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x88,大高,Ōtaka,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x8A,笠寺,Kasadera,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x8C,熱田,Atsuta,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x8D,金山,Kinzan,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x8E,尾頭橋,Otōbashi,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x90,名古屋,Nagoya,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x92,枇杷島,Biwajima,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x94,清洲,Kiyosu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x96,稲沢,Inazawa,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x99,尾張一宮,Owariichinomiya,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x9B,木曽川,Kisogawa,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x9E,岐阜,Gifu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0x9F,西岐阜,Nishigifu,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0xA1,穂積,Hozumi,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0xA3,大垣,Ōgaki,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0xA6,垂井,Tarui,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0xA8,関ケ原,Sekigahara,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0xAA,柏原,Kashiwabara,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0xAB,近江長岡,Ōminagaoka,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0xAD,醒ヶ井,Samegai,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x01,0xAF,米原,Yonehara,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xB1,彦根,Hikone,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xB2,南彦根,Minamihikone,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xB3,河瀬,Kawase,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xB5,稲枝,Inae,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xB6,能登川,Notogawa,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xB8,安土,Azuchi,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xBA,近江八幡,Ōmihachiman,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xBC,篠原,Shinohara,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xBE,野洲,Yasu,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xC0,守山,Moriyama,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xC1,栗東,Rittō,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xC2,草津,Kusatsu,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xC3,南草津,Minamikusatsu,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xC5,瀬田,Seta,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xC6,石山,Ishiyama,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xC7,膳所,Zeze,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xC8,大津,Ōtsu,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xCA,山科,Yamashina,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xCC,京都,Kyōto,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xCD,西大路,Nishiōji,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xCF,桂川,Katsuragawa,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xD0,向日町,Mukōmachi,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xD2,長岡京,Nagaokakyō,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xD5,山崎,Yamazaki,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xD6,島本,Shimamoto,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xD8,高槻,Takatsuki,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xDB,摂津富田,Settsutonda,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xDD,茨木,Ibaraki,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xE0,千里丘,Senrioka,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xE1,岸辺,Kishibe,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xE2,吹田,Suita,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xE5,東淀川,Higashiyodogawa,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xE6,新大阪,Shinōsaka,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xE8,大阪,Ōsaka,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xEA,塚本,Tsukamoto,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xEC,尼崎,Amagasaki,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xEE,立花,Rikka,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xEF,甲子園口,Kōshienguchi,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xF1,西宮,Nishinomiya,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xF2,さくら夙川,Sakurashukugawa,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xF3,芦屋,Ashiya,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xF4,甲南山手,Kōnanyamate,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xF6,摂津本山,Settsumotoyama,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xF7,住吉,Sumiyoshi,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xF8,六甲道,Rokkōmichi,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xF9,摩耶,Maya,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xFA,灘,Nada,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xFB,三ノ宮,Sannomiya,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xFC,元町,Motomachi,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
+0,0x01,0xFD,神戸,Kōbe,東海道本,Tōkaidō Main,西日本旅客鉄道,JR West
 0,0x02,0x01,東京,Tokyo,東北本,Tōhokuhon,東日本旅客鉄道,JR East
 0,0x02,0x02,神田,Kanda,東北本,Tōhokuhon,東日本旅客鉄道,JR East
 0,0x02,0x03,秋葉原,Akihabara,東北本,Tōhokuhon,東日本旅客鉄道,JR East
@@ -292,7 +293,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x02,0x9B,花巻,Hanamaki,東北本,Tōhokuhon,東日本旅客鉄道,JR East
 0,0x02,0x9C,花巻空港,Hanamakikūkō,東北本,Tōhokuhon,東日本旅客鉄道,JR East
 0,0x02,0x9E,石鳥谷,Ishidoriya,東北本,Tōhokuhon,東日本旅客鉄道,JR East
-0,0x02,0x9F,日詰,Hidzume,東北本,Tōhokuhon,東日本旅客鉄道,JR East
+0,0x02,0x9F,日詰,Hizume,東北本,Tōhokuhon,東日本旅客鉄道,JR East
 0,0x02,0xA0,古館,Furudate,東北本,Tōhokuhon,東日本旅客鉄道,JR East
 0,0x02,0xA1,矢幅,Yahaba,東北本,Tōhokuhon,東日本旅客鉄道,JR East
 0,0x02,0xA3,岩手飯岡,Iwateīoka,東北本,Tōhokuhon,東日本旅客鉄道,JR East
@@ -632,7 +633,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x06,0x23,香椎,Kashī,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x24,千早,Chihaya,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x25,箱崎,Hakozaki,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
-0,0x06,0x26,吉塚,Yoshidzuka,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
+0,0x06,0x26,吉塚,Yoshizuka,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x27,博多,Hakata,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x28,竹下,Takeshita,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x29,笹原,Sasahara,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
@@ -656,7 +657,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x06,0x3B,久留米,Kurume,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x3D,荒木,Araki,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x3F,西牟田,Nishimuta,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
-0,0x06,0x41,羽犬塚,Hainudzuka,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
+0,0x06,0x41,羽犬塚,Hainuzuka,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x43,船小屋,Funagoya,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x45,瀬高,Setaka,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x47,南瀬高,Minamisetaka,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
@@ -737,16 +738,32 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x09,0x0F,敦賀,Tsuruga,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x16,武生,Takefu,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x17,鯖江,Sabae,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x18,北鯖江,KitaSabae,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x19,大土呂,Ōtsurugi,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x1A,越前花堂,Echizen-Hanamachi,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x1B,（货）南福井,MinamiFukui,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x1C,福井,Fukui,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x21,芦原温泉,Awaraonsen,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x22,細呂木,Hirayoshi,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x23,牛ヶ谷,Urakawagaya,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x24,大聖寺,Daisetsu,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x26,加賀温泉,Kagaonsen,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x37,金沢,Kanazawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x38,（货）金沢货物总站,Kanazawa-Ginkōtai,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x39,東金沢,Higashikanazawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x3A,森本,Morimoto,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x3B,津幡,Tsubata,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x42,高岡,Takaoka,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x43,越中大門,Etchūdaimon,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x44,小杉,Kosugi,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x48,富山,Toyama,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
-0,0x09,0x4F,魚津,Uodzu,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x49,（货）富山货物,Toyama-Ginkōtai,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x4A,新富山口,ShinToyama-guchi,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x4B,東富山,Higashitoyama,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x4C,水桥,Mizukawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x4D,滑川,Wakakawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x4E,东滑川,Higashiwakakawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x4F,魚津,Uozu,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x50,黒部,Kurobe,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x5C,糸魚川,Itoigawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x0A,0x02,兵庫,Hyōgo,山陽本,Sanyōhon,西日本旅客鉄道,JR West
@@ -855,7 +872,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x0B,0x07,花園,Hanazono,山陰本,Saninhon,西日本旅客鉄道,JR West
 0,0x0B,0x08,太秦,Uzumasa,山陰本,Saninhon,西日本旅客鉄道,JR West
 0,0x0B,0x09,嵯峨嵐山,Sagaarashiyama,山陰本,Saninhon,西日本旅客鉄道,JR West
-0,0x0B,0x0B,保津峡,Hodzukyō,山陰本,Saninhon,西日本旅客鉄道,JR West
+0,0x0B,0x0B,保津峡,Hozukyō,山陰本,Saninhon,西日本旅客鉄道,JR West
 0,0x0B,0x0D,馬堀,Mabori,山陰本,Saninhon,西日本旅客鉄道,JR West
 0,0x0B,0x0E,亀岡,Kameoka,山陰本,Saninhon,西日本旅客鉄道,JR West
 0,0x0B,0x0F,並河,Namikawa,山陰本,Saninhon,西日本旅客鉄道,JR West
@@ -980,7 +997,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x0D,0x49,星置,Hoshioki,函館本,Hakodatehon,北海道旅客鉄道,JR Hokkaido
 0,0x0D,0x4A,稲穂,Inaho,函館本,Hakodatehon,北海道旅客鉄道,JR Hokkaido
 0,0x0D,0x4B,手稲,Teine,函館本,Hakodatehon,北海道旅客鉄道,JR Hokkaido
-0,0x0D,0x4D,稲積公園,Inadzumikōen,函館本,Hakodatehon,北海道旅客鉄道,JR Hokkaido
+0,0x0D,0x4D,稲積公園,Inazumikōen,函館本,Hakodatehon,北海道旅客鉄道,JR Hokkaido
 0,0x0D,0x4E,発寒,Hatsusamu,函館本,Hakodatehon,北海道旅客鉄道,JR Hokkaido
 0,0x0D,0x4F,発寒中央,Hassamuchūō,函館本,Hakodatehon,北海道旅客鉄道,JR Hokkaido
 0,0x0D,0x50,琴似,Kotoni,函館本,Hakodatehon,北海道旅客鉄道,JR Hokkaido
@@ -1051,7 +1068,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x10,0x08,鴨川,Kamogawa,予讃,Yosan,四国旅客鉄道,JR Shikoku
 0,0x10,0x09,八十場,Yasoba,予讃,Yosan,四国旅客鉄道,JR Shikoku
 0,0x10,0x0B,坂出,Sakaide,予讃,Yosan,四国旅客鉄道,JR Shikoku
-0,0x10,0x0C,宇多津,Utadzu,予讃,Yosan,四国旅客鉄道,JR Shikoku
+0,0x10,0x0C,宇多津,Utazu,予讃,Yosan,四国旅客鉄道,JR Shikoku
 0,0x10,0x0D,丸亀,Marugame,予讃,Yosan,四国旅客鉄道,JR Shikoku
 0,0x10,0x0E,讃岐塩屋,Sanukishioya,予讃,Yosan,四国旅客鉄道,JR Shikoku
 0,0x10,0x10,多度津,Tadotsu,予讃,Yosan,四国旅客鉄道,JR Shikoku
@@ -1071,7 +1088,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x10,0x26,新居浜,Niihama,予讃,Yosan,四国旅客鉄道,JR Shikoku
 0,0x10,0x27,中萩,Nakahagi,予讃,Yosan,四国旅客鉄道,JR Shikoku
 0,0x10,0x29,伊予西条,Iyosaijō,予讃,Yosan,四国旅客鉄道,JR Shikoku
-0,0x10,0x2A,石鎚山,Ishidzuchisan,予讃,Yosan,四国旅客鉄道,JR Shikoku
+0,0x10,0x2A,石鎚山,Ishizuchisan,予讃,Yosan,四国旅客鉄道,JR Shikoku
 0,0x10,0x2F,壬生川,Nyuugawa,予讃,Yosan,四国旅客鉄道,JR Shikoku
 0,0x10,0x3E,柳原,Yanagihara,予讃,Yosan,四国旅客鉄道,JR Shikoku
 0,0x10,0x3F,粟井,Awai,予讃,Yosan,四国旅客鉄道,JR Shikoku
@@ -1131,7 +1148,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x12,0x45,柳田,Yanagida,奥羽本,Ōuhon,東日本旅客鉄道,JR East
 0,0x12,0x46,横手,Yokote,奥羽本,Ōuhon,東日本旅客鉄道,JR East
 0,0x12,0x48,後三年,Gosannen,奥羽本,Ōuhon,東日本旅客鉄道,JR East
-0,0x12,0x49,飯詰,Īdzume,奥羽本,Ōuhon,東日本旅客鉄道,JR East
+0,0x12,0x49,飯詰,Īzume,奥羽本,Ōuhon,東日本旅客鉄道,JR East
 0,0x12,0x4A,大曲,Ōmagari,奥羽本,Ōuhon,東日本旅客鉄道,JR East
 0,0x12,0x4B,神宮寺,Jinguuji,奥羽本,Ōuhon,東日本旅客鉄道,JR East
 0,0x12,0x4D,刈和野,Kariwano,奥羽本,Ōuhon,東日本旅客鉄道,JR East
@@ -1139,7 +1156,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x12,0x55,土崎,Tsuchizaki,奥羽本,Ōuhon,東日本旅客鉄道,JR East
 0,0x12,0x58,追分,Oiwake,奥羽本,Ōuhon,東日本旅客鉄道,JR East
 0,0x12,0x59,大久保,Okubo,奥羽本,Ōuhon,東日本旅客鉄道,JR East
-0,0x12,0x5A,羽後飯塚,Ugoīdzuka,奥羽本,Ōuhon,東日本旅客鉄道,JR East
+0,0x12,0x5A,羽後飯塚,Ugoīzuka,奥羽本,Ōuhon,東日本旅客鉄道,JR East
 0,0x12,0x5B,井川さくら,Igawasakura,奥羽本,Ōuhon,東日本旅客鉄道,JR East
 0,0x12,0x5C,八郎潟,Hachirōgata,奥羽本,Ōuhon,東日本旅客鉄道,JR East
 0,0x12,0x6F,大館,Ōdate,奥羽本,Ōuhon,東日本旅客鉄道,JR East
@@ -1413,9 +1430,9 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x21,0xCF,木古内,Kikonai,江差,Esashi,北海道旅客鉄道,JR Hokkaido
 0,0x21,0xD0,渡島鶴岡,ToshimaTsuruoka,江差,Esashi,北海道旅客鉄道,JR Hokkaido
 0,0x21,0xDA,江差,Esashi,江差,Esashi,北海道旅客鉄道,JR Hokkaido
-0,0x22,0x02,荒尾,Arao,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x22,0x03,美濃赤坂,Minoakasaka,東海道本,Tōkaidōhon,東海旅客鉄道,JR Central
-0,0x22,0x92,会津高原,Aidzukōgen,会津鉄道,Aidzutetsudō,会津鉄道,Aizu Railway
+0,0x22,0x02,荒尾,Arao,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x22,0x03,美濃赤坂,Minoakasaka,東海道本,Tōkaidō Main,東海旅客鉄道,JR Central
+0,0x22,0x92,会津高原,Aizukōgen,会津鉄道,Aizutetsudō,会津鉄道,Aizu Railway
 0,0x23,0x01,尼崎,Amagasaki,JR東西,JRtōzai,西日本旅客鉄道,JR West
 0,0x23,0x03,加島,Kashima,JR東西,JRtōzai,西日本旅客鉄道,JR West
 0,0x23,0x05,御幣島,Mitejima,JR東西,JRtōzai,西日本旅客鉄道,JR West
@@ -1423,7 +1440,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x23,0x08,新福島,Shinfukushima,JR東西,JRtōzai,西日本旅客鉄道,JR West
 0,0x23,0x09,北新地,Kitashinchi,JR東西,JRtōzai,西日本旅客鉄道,JR West
 0,0x23,0x0B,大阪天満宮,Ōsakatenmangū,JR東西,JRtōzai,西日本旅客鉄道,JR West
-0,0x23,0x0D,大阪城北詰,ŌsakajōKitadzume,JR東西,JRtōzai,西日本旅客鉄道,JR West
+0,0x23,0x0D,大阪城北詰,ŌsakajōKitazume,JR東西,JRtōzai,西日本旅客鉄道,JR West
 0,0x23,0x42,清音,Seion,伯備,Hakubi,西日本旅客鉄道,JR West
 0,0x23,0x43,総社,Sōja,伯備,Hakubi,西日本旅客鉄道,JR West
 0,0x23,0x44,豪渓,Gōkei,伯備,Hakubi,西日本旅客鉄道,JR West
@@ -1454,7 +1471,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x23,0x97,東名,Tōmei,仙石,Sengoku,東日本旅客鉄道,JR East
 0,0x23,0x98,野蒜,Nobiru,仙石,Sengoku,東日本旅客鉄道,JR East
 0,0x23,0x9A,陸前小野,Rikuzenono,仙石,Sengoku,東日本旅客鉄道,JR East
-0,0x23,0x9B,鹿妻,Kadzuma,仙石,Sengoku,東日本旅客鉄道,JR East
+0,0x23,0x9B,鹿妻,Kazuma,仙石,Sengoku,東日本旅客鉄道,JR East
 0,0x23,0x9C,矢本,Yamoto,仙石,Sengoku,東日本旅客鉄道,JR East
 0,0x23,0x9D,東矢本,Higashiyamoto,仙石,Sengoku,東日本旅客鉄道,JR East
 0,0x23,0x9E,陸前赤井,Rikuzenakai,仙石,Sengoku,東日本旅客鉄道,JR East
@@ -1660,12 +1677,12 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x2B,0x84,吹越,Fukikoshi,大湊,Ōminato,東日本旅客鉄道,JR East
 0,0x2B,0x86,陸奥横浜,Mutsuyokohama,大湊,Ōminato,東日本旅客鉄道,JR East
 0,0x2B,0xC6,室蘭,Muroran,室蘭本,Muroranhon,北海道旅客鉄道,JR Hokkaido
-0,0x2C,0x07,中之条,Nakanojō,吾妻,Adzuma,東日本旅客鉄道,JR East
-0,0x2C,0x0E,長野原草津口,Naganoharakusatsuguchi,吾妻,Adzuma,東日本旅客鉄道,JR East
-0,0x2C,0x13,万座・鹿沢口,ManzaKazawakuchi,吾妻,Adzuma,東日本旅客鉄道,JR East
+0,0x2C,0x07,中之条,Nakanojō,吾妻,Azuma,東日本旅客鉄道,JR East
+0,0x2C,0x0E,長野原草津口,Naganoharakusatsuguchi,吾妻,Azuma,東日本旅客鉄道,JR East
+0,0x2C,0x13,万座・鹿沢口,ManzaKazawakuchi,吾妻,Azuma,東日本旅客鉄道,JR East
 0,0x2C,0x41,周防下郷,Suōshimogō,山口,Yamaguchi,西日本旅客鉄道,JR West
 0,0x2C,0x42,上郷,Kamisato,山口,Yamaguchi,西日本旅客鉄道,JR West
-0,0x2C,0x43,仁保津,Nihodzu,山口,Yamaguchi,西日本旅客鉄道,JR West
+0,0x2C,0x43,仁保津,Nihozu,山口,Yamaguchi,西日本旅客鉄道,JR West
 0,0x2C,0x44,大歳,Ōtoshi,山口,Yamaguchi,西日本旅客鉄道,JR West
 0,0x2D,0x03,前橋,Maebashi,両毛,Ryōmō,東日本旅客鉄道,JR East
 0,0x2D,0x05,前橋大島,Maebashioshima,両毛,Ryōmō,東日本旅客鉄道,JR East
@@ -1746,7 +1763,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x30,0x09,烏山,Karasuyama,烏山,Uzan,東日本旅客鉄道,JR East
 0,0x30,0x81,北上,Hokujō,北上,Hokujō,東日本旅客鉄道,JR East
 0,0x30,0x82,柳原,Yanagihara,北上,Hokujō,東日本旅客鉄道,JR East
-0,0x30,0x83,江釣子,Edzuriko,北上,Hokujō,東日本旅客鉄道,JR East
+0,0x30,0x83,江釣子,Ezuriko,北上,Hokujō,東日本旅客鉄道,JR East
 0,0x30,0x84,藤根,Fujine,北上,Hokujō,東日本旅客鉄道,JR East
 0,0x30,0x86,立川目,Tatekawame,北上,Hokujō,東日本旅客鉄道,JR East
 0,0x30,0x8C,ほっとゆだ,Hottoyuda,北上,Hokujō,東日本旅客鉄道,JR East
@@ -1756,7 +1773,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x31,0x42,博労町,Bakurōchō,境,Sakai,西日本旅客鉄道,JR West
 0,0x31,0x43,富士見町,Fujimichō,境,Sakai,西日本旅客鉄道,JR West
 0,0x31,0x44,後藤,Gotō,境,Sakai,西日本旅客鉄道,JR West
-0,0x31,0x4C,大篠津町,Ōshinodzu-chō,境,Sakai,西日本旅客鉄道,JR West
+0,0x31,0x4C,大篠津町,Ōshinozu-chō,境,Sakai,西日本旅客鉄道,JR West
 0,0x31,0x4D,米子空港,Yonagokūkō,境,Sakai,西日本旅客鉄道,JR West
 0,0x31,0x81,盛岡,Morioka,田沢湖,Tazawako,東日本旅客鉄道,JR East
 0,0x31,0x82,大釜,Ōkama,田沢湖,Tazawako,東日本旅客鉄道,JR East
@@ -2024,8 +2041,8 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x40,0x29,西気賀,Nishikiga,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
 0,0x40,0x2B,寸座,Sun-za,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
 0,0x40,0x2D,浜名湖佐久米,HamanakoSakume,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
-0,0x40,0x2F,東都筑,Higashitsudzuki,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
-0,0x40,0x31,都筑,Tsudzuki,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
+0,0x40,0x2F,東都筑,Higashitsuzuki,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
+0,0x40,0x31,都筑,Tsuzuki,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
 0,0x40,0x33,三ヶ日,Mikkabi,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
 0,0x40,0x34,奥浜名湖,Okuhamanako,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
 0,0x40,0x35,尾奈,ONa,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
@@ -2043,14 +2060,14 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x41,0x26,下川合,Shimokawai,飯田,Īda,東海旅客鉄道,JR Central
 0,0x41,0x27,中部天竜,Chūbutenryū,飯田,Īda,東海旅客鉄道,JR Central
 0,0x41,0x29,佐久間,Sakuma,飯田,Īda,東海旅客鉄道,JR Central
-0,0x41,0x2A,相月,Aidzuki,飯田,Īda,東海旅客鉄道,JR Central
+0,0x41,0x2A,相月,Aizuki,飯田,Īda,東海旅客鉄道,JR Central
 0,0x41,0x3F,天竜峡,Tenryūkyō,飯田,Īda,東海旅客鉄道,JR Central
 0,0x42,0x01,岡崎,Okazaki,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x03,六名,Roku-mei,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x05,中岡崎,Nakaokazaki,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x07,北岡崎,Kitaokazaki,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x09,大門,Daimon,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
-0,0x42,0x0B,北野桝塚,Kitanomasudzuka,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
+0,0x42,0x0B,北野桝塚,Kitanomasuzuka,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x0D,三河上郷,Mikawakamigō,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x0F,永覚,Ekaku,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x11,末野原,Suenohara,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
@@ -2059,7 +2076,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x42,0x17,新豊田,Shintoyota,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x18,愛環梅坪,Aikanumetsubo,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x19,四郷,Yogō,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
-0,0x42,0x1A,貝津,Kaidzu,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
+0,0x42,0x1A,貝津,Kaizu,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x1B,保見,Homi,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x1D,篠原,Shinohara,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
 0,0x42,0x1F,八草,Yakusa,愛知環状鉄道,Aichi Loop Line Co.,愛知環状鉄道,Aichi Loop Line Co.
@@ -2317,23 +2334,23 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x58,0x4E,鍋島,Nabeshima,長崎本,Nagasakihon,九州旅客鉄道,JR Kyusyu
 0,0x58,0x4F,バルーンさが,Barunsaga,長崎本,Nagasakihon,九州旅客鉄道,JR Kyusyu
 0,0x58,0x50,久保田,Kubota,長崎本,Nagasakihon,九州旅客鉄道,JR Kyusyu
-0,0x58,0x51,牛津,Ushidzu,長崎本,Nagasakihon,九州旅客鉄道,JR Kyusyu
+0,0x58,0x51,牛津,Ushizu,長崎本,Nagasakihon,九州旅客鉄道,JR Kyusyu
 0,0x58,0x53,肥前山口,Hizenyamaguchi,長崎本,Nagasakihon,九州旅客鉄道,JR Kyusyu
 0,0x58,0x6B,諫早,Isahaya,長崎本,Nagasakihon,九州旅客鉄道,JR Kyusyu
 0,0x58,0x73,浦上,Uragami,長崎本,Nagasakihon,九州旅客鉄道,JR Kyusyu
 0,0x58,0x74,長崎,Nagasaki,長崎本,Nagasakihon,九州旅客鉄道,JR Kyusyu
-0,0x59,0x06,真倉,Magura,舞鶴,Maidzuru,西日本旅客鉄道,JR West
-0,0x59,0x07,西舞鶴,Nishimaidzuru,舞鶴,Maidzuru,西日本旅客鉄道,JR West
-0,0x59,0x09,東舞鶴,Higashimaidzuru,舞鶴,Maidzuru,西日本旅客鉄道,JR West
+0,0x59,0x06,真倉,Magura,舞鶴,Maizuru,西日本旅客鉄道,JR West
+0,0x59,0x07,西舞鶴,Nishimaizuru,舞鶴,Maizuru,西日本旅客鉄道,JR West
+0,0x59,0x09,東舞鶴,Higashimaizuru,舞鶴,Maizuru,西日本旅客鉄道,JR West
 0,0x59,0x25,西敦賀,Nishitsuruga,小浜,Obama,西日本旅客鉄道,JR West
 0,0x59,0x47,本川内,Honkawachi,長崎,Nagasaki,九州旅客鉄道,JR Kyusyu
 0,0x59,0x49,長与,Nagayo,長崎,Nagasaki,九州旅客鉄道,JR Kyusyu
-0,0x5A,0x01,豊岡,Toyooka,宮津,Miyadzu,北近畿タンゴ鉄道,Kitakinki Tango Railway
-0,0x5A,0x02,但馬三江,Tajimamie,宮津,Miyadzu,北近畿タンゴ鉄道,Kitakinki Tango Railway
-0,0x5A,0x09,網野,Amino,宮津,Miyadzu,北近畿タンゴ鉄道,Kitakinki Tango Railway
-0,0x5A,0x0B,峰山,Mineyama,宮津,Miyadzu,北近畿タンゴ鉄道,Kitakinki Tango Railway
-0,0x5A,0x19,四所,Yosho,宮津,Miyadzu,北近畿タンゴ鉄道,Kitakinki Tango Railway
-0,0x5A,0x1B,西舞鶴,Nishimaidzuru,宮津,Miyadzu,北近畿タンゴ鉄道,Kitakinki Tango Railway
+0,0x5A,0x01,豊岡,Toyooka,宮津,Miyazu,北近畿タンゴ鉄道,Kitakinki Tango Railway
+0,0x5A,0x02,但馬三江,Tajimamie,宮津,Miyazu,北近畿タンゴ鉄道,Kitakinki Tango Railway
+0,0x5A,0x09,網野,Amino,宮津,Miyazu,北近畿タンゴ鉄道,Kitakinki Tango Railway
+0,0x5A,0x0B,峰山,Mineyama,宮津,Miyazu,北近畿タンゴ鉄道,Kitakinki Tango Railway
+0,0x5A,0x19,四所,Yosho,宮津,Miyazu,北近畿タンゴ鉄道,Kitakinki Tango Railway
+0,0x5A,0x1B,西舞鶴,Nishimaizuru,宮津,Miyazu,北近畿タンゴ鉄道,Kitakinki Tango Railway
 0,0x5B,0x02,福島,Fukushima,大阪環状,Ōsaka Loop,西日本旅客鉄道,JR West
 0,0x5B,0x03,野田,Noda,大阪環状,Ōsaka Loop,西日本旅客鉄道,JR West
 0,0x5B,0x04,西九条,Nishikujō,大阪環状,Ōsaka Loop,西日本旅客鉄道,JR West
@@ -2343,7 +2360,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x5B,0x0A,今宮,Imamiya,大阪環状,Ōsaka Loop,西日本旅客鉄道,JR West
 0,0x5B,0x0B,新今宮,Shinimamiya,大阪環状,Ōsaka Loop,西日本旅客鉄道,JR West
 0,0x5B,0x4E,山本,Yamamoto,唐津,Karatsu,九州旅客鉄道,JR Kyusyu
-0,0x5B,0x4F,鬼塚,Onidzuka,唐津,Karatsu,九州旅客鉄道,JR Kyusyu
+0,0x5B,0x4F,鬼塚,Onizuka,唐津,Karatsu,九州旅客鉄道,JR Kyusyu
 0,0x5B,0x50,唐津,Karatsu,唐津,Karatsu,九州旅客鉄道,JR Kyusyu
 0,0x5B,0x51,西唐津,Nishikaratsu,唐津,Karatsu,九州旅客鉄道,JR Kyusyu
 0,0x5C,0x02,安治川口,Ajikawaguchi,桜島,Sakurajima,西日本旅客鉄道,JR West
@@ -2361,7 +2378,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x5D,0x0A,北伊丹,Kitaitami,福知山,Fukuchiyama,西日本旅客鉄道,JR West
 0,0x5D,0x0C,川西池田,Kawanishiikeda,福知山,Fukuchiyama,西日本旅客鉄道,JR West
 0,0x5D,0x0F,中山寺,Nakayamadera,福知山,Fukuchiyama,西日本旅客鉄道,JR West
-0,0x5D,0x11,宝塚,Takaradzuka,福知山,Fukuchiyama,西日本旅客鉄道,JR West
+0,0x5D,0x11,宝塚,Takarazuka,福知山,Fukuchiyama,西日本旅客鉄道,JR West
 0,0x5D,0x12,生瀬,Namase,福知山,Fukuchiyama,西日本旅客鉄道,JR West
 0,0x5D,0x14,西宮名塩,Nishinomiyanajio,福知山,Fukuchiyama,西日本旅客鉄道,JR West
 0,0x5D,0x15,武田尾,Takedao,福知山,Fukuchiyama,西日本旅客鉄道,JR West
@@ -2393,7 +2410,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x5E,0x44,小串郷,Ogushigō,大村,Ōmura,九州旅客鉄道,JR Kyusyu
 0,0x5E,0x45,川棚,Kawatana,大村,Ōmura,九州旅客鉄道,JR Kyusyu
 0,0x5E,0x4D,大村,Ōmura,大村,Ōmura,九州旅客鉄道,JR Kyusyu
-0,0x5F,0x01,JR難波,JRNanba,関西本,Kansaihon,西日本旅客鉄道,JR West
+0,0x5F,0x01,JR難波,JRNamba,関西本,Kansaihon,西日本旅客鉄道,JR West
 0,0x5F,0x05,東部市場前,Tōbuichibamae,関西本,Kansaihon,西日本旅客鉄道,JR West
 0,0x5F,0x06,平野,Heiya,関西本,Kansaihon,西日本旅客鉄道,JR West
 0,0x5F,0x07,加美,Kami,関西本,Kansaihon,西日本旅客鉄道,JR West
@@ -2410,7 +2427,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x5F,0x14,郡山,Koriyama,関西本,Kansaihon,西日本旅客鉄道,JR West
 0,0x5F,0x16,奈良,Nara,関西本,Kansaihon,西日本旅客鉄道,JR West
 0,0x5F,0x18,平城山,Narayama,関西本,Kansaihon,西日本旅客鉄道,JR West
-0,0x5F,0x1A,木津,Kidzu,関西本,Kansaihon,西日本旅客鉄道,JR West
+0,0x5F,0x1A,木津,Kizu,関西本,Kansaihon,西日本旅客鉄道,JR West
 0,0x5F,0x1C,加茂,Kamo,関西本,Kansaihon,西日本旅客鉄道,JR West
 0,0x5F,0x1E,笠置,Kasagi,関西本,Kansaihon,西日本旅客鉄道,JR West
 0,0x5F,0x1F,大河原,Ōgawara,関西本,Kansaihon,西日本旅客鉄道,JR West
@@ -2456,6 +2473,11 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x60,0x15,玉水,Tamamizu,奈良,Nara,西日本旅客鉄道,JR West
 0,0x60,0x17,棚倉,Tanagura,奈良,Nara,西日本旅客鉄道,JR West
 0,0x60,0x19,上狛,Kamikoma,奈良,Nara,西日本旅客鉄道,JR West
+0,0x60,0x1A,木津,Kamikoma,奈良,Nara,西日本旅客鉄道,JR West
+0,0x60,0x1B,平城山,Kamikoma,奈良,Nara,西日本旅客鉄道,JR West
+0,0x60,0x1C,佐保信号場,Kamikoma,奈良,Nara,西日本旅客鉄道,JR West
+0,0x60,0x1D,奈良,Nara,奈良,Nara,西日本旅客鉄道,JR West
+0,0x60,0x1E,奈良,Nara,奈良,Nara,西日本旅客鉄道,JR West
 0,0x60,0x1F,京終,Kyōbate,桜井,Sakurai,西日本旅客鉄道,JR West
 0,0x60,0x20,帯解,Obitoke,桜井,Sakurai,西日本旅客鉄道,JR West
 0,0x60,0x21,櫟本,Ichinomoto,桜井,Sakurai,西日本旅客鉄道,JR West
@@ -2471,7 +2493,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x60,0x2E,高田,Takada,和歌山,Wakayama,西日本旅客鉄道,JR West
 0,0x60,0x2F,JR五位堂,JRGoidō,和歌山,Wakayama,西日本旅客鉄道,JR West
 0,0x60,0x30,香芝,Kashiba,和歌山,Wakayama,西日本旅客鉄道,JR West
-0,0x60,0x31,志都美,Shidzumi,和歌山,Wakayama,西日本旅客鉄道,JR West
+0,0x60,0x31,志都美,Shizumi,和歌山,Wakayama,西日本旅客鉄道,JR West
 0,0x60,0x32,畠田,Hatada,和歌山,Wakayama,西日本旅客鉄道,JR West
 0,0x62,0x03,和田岬,Wadamisaki,山陽本,Sanyōhon,西日本旅客鉄道,JR West
 0,0x62,0x4F,筑後大石,Chikugoōishi,久大本,Kudaihon,九州旅客鉄道,JR Kyusyu
@@ -2498,7 +2520,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x63,0x18,久米田,Kumeta,阪和,Hanwa,西日本旅客鉄道,JR West
 0,0x63,0x19,下松,Kudamatsu,阪和,Hanwa,西日本旅客鉄道,JR West
 0,0x63,0x1B,東岸和田,Higashikishiwada,阪和,Hanwa,西日本旅客鉄道,JR West
-0,0x63,0x1C,東貝塚,Higashikaidzuka,阪和,Hanwa,西日本旅客鉄道,JR West
+0,0x63,0x1C,東貝塚,Higashikaizuka,阪和,Hanwa,西日本旅客鉄道,JR West
 0,0x63,0x1E,和泉橋本,Izumihashimoto,阪和,Hanwa,西日本旅客鉄道,JR West
 0,0x63,0x1F,東佐野,Higashisano,阪和,Hanwa,西日本旅客鉄道,JR West
 0,0x63,0x21,熊取,Kumatori,阪和,Hanwa,西日本旅客鉄道,JR West
@@ -2513,7 +2535,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x63,0x31,紀伊中ノ島,Kii Nakanoshima,阪和,Hanwa,西日本旅客鉄道,JR West
 0,0x64,0x42,平成,Heisei,豊肥本,Yutakakoehon,九州旅客鉄道,JR Kyusyu
 0,0x64,0x46,水前寺,Suizenji,豊肥本,Yutakakoehon,九州旅客鉄道,JR Kyusyu
-0,0x64,0x4A,武蔵塚,Musashidzuka,豊肥本,Yutakakoehon,九州旅客鉄道,JR Kyusyu
+0,0x64,0x4A,武蔵塚,Musashizuka,豊肥本,Yutakakoehon,九州旅客鉄道,JR Kyusyu
 0,0x64,0x4B,光の森,Hikarinomori,豊肥本,Yutakakoehon,九州旅客鉄道,JR Kyusyu
 0,0x64,0x4C,三里木,Sanrigi,豊肥本,Yutakakoehon,九州旅客鉄道,JR Kyusyu
 0,0x64,0x58,宮地,Miyaji,豊肥本,Yutakakoehon,九州旅客鉄道,JR Kyusyu
@@ -2571,7 +2593,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x69,0x21,JR三山木,JRMiyamaki,片町,Katamachi,西日本旅客鉄道,JR West
 0,0x69,0x22,下狛,Shimokoma,片町,Katamachi,西日本旅客鉄道,JR West
 0,0x69,0x23,祝園,Hōsono,片町,Katamachi,西日本旅客鉄道,JR West
-0,0x69,0x24,西木津,Nishikidzu,片町,Katamachi,西日本旅客鉄道,JR West
+0,0x69,0x24,西木津,Nishikizu,片町,Katamachi,西日本旅客鉄道,JR West
 0,0x69,0x83,蔵本,Zōhon,徳島,Tokushima,四国旅客鉄道,JR Shikoku
 0,0x69,0x84,鮎喰,Akui,徳島,Tokushima,四国旅客鉄道,JR Shikoku
 0,0x69,0x85,府中,Fuchu,徳島,Tokushima,四国旅客鉄道,JR Shikoku
@@ -2613,7 +2635,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x6D,0x17,近江高島,Ōmitakashima,湖西,Kosai,西日本旅客鉄道,JR West
 0,0x6D,0x18,安曇川,Adogawa,湖西,Kosai,西日本旅客鉄道,JR West
 0,0x6D,0x19,新旭,Shinasahi,湖西,Kosai,西日本旅客鉄道,JR West
-0,0x6D,0x1A,近江今津,Ōmiimadzu,湖西,Kosai,西日本旅客鉄道,JR West
+0,0x6D,0x1A,近江今津,Ōmiimazu,湖西,Kosai,西日本旅客鉄道,JR West
 0,0x6D,0x1C,近江中庄,Ōminakashō,湖西,Kosai,西日本旅客鉄道,JR West
 0,0x6D,0x1D,マキノ,Makino,湖西,Kosai,西日本旅客鉄道,JR West
 0,0x6D,0x1F,永原,Nagahara,湖西,Kosai,西日本旅客鉄道,JR West
@@ -2650,8 +2672,8 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x6F,0x51,小竹,Kodake,筑豊本,Chikuhōhon,九州旅客鉄道,JR Kyusyu
 0,0x6F,0x53,鯰田,Namazuta,筑豊本,Chikuhōhon,九州旅客鉄道,JR Kyusyu
 0,0x6F,0x54,浦田,Urata,筑豊本,Chikuhōhon,九州旅客鉄道,JR Kyusyu
-0,0x6F,0x55,新飯塚,Shinīdzuka,筑豊本,Chikuhōhon,九州旅客鉄道,JR Kyusyu
-0,0x6F,0x56,飯塚,Īdzuka,筑豊本,Chikuhōhon,九州旅客鉄道,JR Kyusyu
+0,0x6F,0x55,新飯塚,Shinīzuka,筑豊本,Chikuhōhon,九州旅客鉄道,JR Kyusyu
+0,0x6F,0x56,飯塚,Īzuka,筑豊本,Chikuhōhon,九州旅客鉄道,JR Kyusyu
 0,0x6F,0x58,天道,Tendō,筑豊本,Chikuhōhon,九州旅客鉄道,JR Kyusyu
 0,0x6F,0x5B,上穂波,Kamihonami,筑豊本,Chikuhōhon,九州旅客鉄道,JR Kyusyu
 0,0x6F,0x5C,筑前内野,Chikuzenuchino,筑豊本,Chikuhōhon,九州旅客鉄道,JR Kyusyu
@@ -2810,7 +2832,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x8F,0x15,極楽寺,Gokurakuji,江ノ島電鉄,Enoshima Electric Railway,江ノ島電鉄,Enoshima Electric Railway
 0,0x8F,0x17,長谷,Hase,江ノ島電鉄,Enoshima Electric Railway,江ノ島電鉄,Enoshima Electric Railway
 0,0x8F,0x19,由比ヶ浜,Yuigahama,江ノ島電鉄,Enoshima Electric Railway,江ノ島電鉄,Enoshima Electric Railway
-0,0x8F,0x1B,和田塚,Wadadzuka,江ノ島電鉄,Enoshima Electric Railway,江ノ島電鉄,Enoshima Electric Railway
+0,0x8F,0x1B,和田塚,Wadazuka,江ノ島電鉄,Enoshima Electric Railway,江ノ島電鉄,Enoshima Electric Railway
 0,0x8F,0x1D,鎌倉,Kamakura,江ノ島電鉄,Enoshima Electric Railway,江ノ島電鉄,Enoshima Electric Railway
 0,0x90,0x01,小田原,Odawara,箱根登山鉄道,Hakonetozantetsudō,箱根登山鉄道,Hakone Tozan Railway
 0,0x90,0x03,箱根板橋,Hakoneitabashi,箱根登山鉄道,Hakonetozantetsudō,箱根登山鉄道,Hakone Tozan Railway
@@ -2918,7 +2940,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x9A,0x14,北山田,Kitayamada,4号,#4,横浜市交通局,Yokohama Subway
 0,0x9A,0x16,センター北,North Center,4号,#4,横浜市交通局,Yokohama Subway
 0,0x9A,0x18,センター南,South Centre,4号,#4,横浜市交通局,Yokohama Subway
-0,0x9A,0x1A,都筑ふれあいの丘,Tsudzukifureainooka,4号,#4,横浜市交通局,Yokohama Subway
+0,0x9A,0x1A,都筑ふれあいの丘,Tsuzukifureainooka,4号,#4,横浜市交通局,Yokohama Subway
 0,0x9A,0x1C,川和町,Kawawamachi,4号,#4,横浜市交通局,Yokohama Subway
 0,0x9A,0x1E,中山,Nakayama,4号,#4,横浜市交通局,Yokohama Subway
 0,0x9D,0x01,浅草,Asakusa,伊勢崎,Isesaki,東武鉄道,Tobu Railway
@@ -3386,7 +3408,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0xC5,0x01,新宿,Shinjuku,本,Hon,京王電鉄,Keio
 0,0xC5,0x02,初台,Hatsudai,本,Hon,京王電鉄,Keio
 0,0xC5,0x03,幡ケ谷,Hatagaya,本,Hon,京王電鉄,Keio
-0,0xC5,0x04,笹塚,Sasadzuka,本,Hon,京王電鉄,Keio
+0,0xC5,0x04,笹塚,Sasazuka,本,Hon,京王電鉄,Keio
 0,0xC5,0x05,代田橋,Daitabashi,本,Hon,京王電鉄,Keio
 0,0xC5,0x06,明大前,Meidaimae,本,Hon,京王電鉄,Keio
 0,0xC5,0x07,下高井戸,Shimo-takaido,本,Hon,京王電鉄,Keio
@@ -4170,7 +4192,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 1,0x82,0x18,日比野,Hibino,名港,Meikō,名古屋市交通局,Nagoya Subway
 1,0x82,0x1C,金山,Kinzan,名城,Meijō,名古屋市交通局,Nagoya Subway
 1,0x82,0x1E,東別院,Higashibetsuin,名城,Meijō,名古屋市交通局,Nagoya Subway
-1,0x82,0x20,上前津,Kamimaedzu,名城,Meijō,名古屋市交通局,Nagoya Subway
+1,0x82,0x20,上前津,Kamimaezu,名城,Meijō,名古屋市交通局,Nagoya Subway
 1,0x82,0x22,矢場町,Yaba-chō,名城,Meijō,名古屋市交通局,Nagoya Subway
 1,0x82,0x24,栄,Sakae,名城,Meijō,名古屋市交通局,Nagoya Subway
 1,0x82,0x26,久屋大通,HisayaŌdōri,名城,Meijō,名古屋市交通局,Nagoya Subway
@@ -4188,7 +4210,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 1,0x83,0x2C,丸の内,Marunouchi,鶴舞,Tsurumai,名古屋市交通局,Nagoya Subway
 1,0x83,0x30,伏見,Fushimi,鶴舞,Tsurumai,名古屋市交通局,Nagoya Subway
 1,0x83,0x34,大須観音,Ōsukannon,鶴舞,Tsurumai,名古屋市交通局,Nagoya Subway
-1,0x83,0x36,上前津,Kamimaedzu,鶴舞,Tsurumai,名古屋市交通局,Nagoya Subway
+1,0x83,0x36,上前津,Kamimaezu,鶴舞,Tsurumai,名古屋市交通局,Nagoya Subway
 1,0x83,0x38,鶴舞,Tsurumai,鶴舞,Tsurumai,名古屋市交通局,Nagoya Subway
 1,0x83,0x3C,荒畑,Arahata,鶴舞,Tsurumai,名古屋市交通局,Nagoya Subway
 1,0x83,0x3E,御器所,Gokiso,鶴舞,Tsurumai,名古屋市交通局,Nagoya Subway
@@ -4303,7 +4325,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 1,0xA5,0x9A,石刀,Iwato,名古屋本,Nagoyahon,名古屋鉄道,Nagoya Railroad
 1,0xA5,0x9C,新木曽川,Shinkisogawa,名古屋本,Nagoyahon,名古屋鉄道,Nagoya Railroad
 1,0xA5,0x9E,黒田,Kuroda,名古屋本,Nagoyahon,名古屋鉄道,Nagoya Railroad
-1,0xA5,0xA0,木曽川堤,Kisogawadzutsumi,名古屋本,Nagoyahon,名古屋鉄道,Nagoya Railroad
+1,0xA5,0xA0,木曽川堤,Kisogawazutsumi,名古屋本,Nagoyahon,名古屋鉄道,Nagoya Railroad
 1,0xA5,0xA2,東笠松,Higashikasamatsu,名古屋本,Nagoyahon,名古屋鉄道,Nagoya Railroad
 1,0xA5,0xA4,笠松,Kasamatsu,名古屋本,Nagoyahon,名古屋鉄道,Nagoya Railroad
 1,0xA5,0xA6,岐南,Ginan,名古屋本,Nagoyahon,名古屋鉄道,Nagoya Railroad
@@ -4460,7 +4482,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 1,0xB2,0x10,玉ノ井,Tamanoi,尾西,Bisai,名古屋鉄道,Nagoya Railroad
 1,0xB3,0x08,笠松,Kasamatsu,竹鼻,Takehana,名古屋鉄道,Nagoya Railroad
 1,0xB3,0x0A,西笠松,Nishikasamatsu,竹鼻,Takehana,名古屋鉄道,Nagoya Railroad
-1,0xB3,0x0C,柳津,Yanaidzu,竹鼻,Takehana,名古屋鉄道,Nagoya Railroad
+1,0xB3,0x0C,柳津,Yanaizu,竹鼻,Takehana,名古屋鉄道,Nagoya Railroad
 1,0xB3,0x0E,南宿,Minamiyadori,竹鼻,Takehana,名古屋鉄道,Nagoya Railroad
 1,0xB3,0x10,須賀,Suga,竹鼻,Takehana,名古屋鉄道,Nagoya Railroad
 1,0xB3,0x12,不破一色,Fuwaishiki,竹鼻,Takehana,名古屋鉄道,Nagoya Railroad
@@ -4590,7 +4612,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0x81,0x1F,淀屋橋,Yodoyabashi,1号,#1,大阪市交通局,Osaka Subway
 2,0x81,0x21,本町,Honchō,1号,#1,大阪市交通局,Osaka Subway
 2,0x81,0x23,心斎橋,Shinsaibashi,1号,#1,大阪市交通局,Osaka Subway
-2,0x81,0x24,なんば,Nanba,1号,#1,大阪市交通局,Osaka Subway
+2,0x81,0x24,なんば,Namba,1号,#1,大阪市交通局,Osaka Subway
 2,0x81,0x25,大国町,Ōkunimachi,1号,#1,大阪市交通局,Osaka Subway
 2,0x81,0x28,動物園前,Dōbutsuenmae,1号,#1,大阪市交通局,Osaka Subway
 2,0x81,0x2A,天王寺,Tennōji,1号,#1,大阪市交通局,Osaka Subway
@@ -4632,7 +4654,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0x83,0x1E,肥後橋,Higobashi,3号,#3,大阪市交通局,Osaka Subway
 2,0x83,0x21,本町,Honchō,3号,#3,大阪市交通局,Osaka Subway
 2,0x83,0x22,四ツ橋,Yotsubashi,3号,#3,大阪市交通局,Osaka Subway
-2,0x83,0x24,なんば,Nanba,3号,#3,大阪市交通局,Osaka Subway
+2,0x83,0x24,なんば,Namba,3号,#3,大阪市交通局,Osaka Subway
 2,0x83,0x25,大国町,Ōkunimachi,3号,#3,大阪市交通局,Osaka Subway
 2,0x83,0x26,花園町,Hanazonochō,3号,#3,大阪市交通局,Osaka Subway
 2,0x83,0x27,岸里,Kishinosato,3号,#3,大阪市交通局,Osaka Subway
@@ -4658,7 +4680,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0x85,0x1F,阿波座,Awaza,5号,#5,大阪市交通局,Osaka Subway
 2,0x85,0x21,西長堀,Nishinagahori,5号,#5,大阪市交通局,Osaka Subway
 2,0x85,0x23,桜川,Sakuragawa,5号,#5,大阪市交通局,Osaka Subway
-2,0x85,0x24,なんば,Nanba,5号,#5,大阪市交通局,Osaka Subway
+2,0x85,0x24,なんば,Namba,5号,#5,大阪市交通局,Osaka Subway
 2,0x85,0x25,日本橋,Nihombashi,5号,#5,大阪市交通局,Osaka Subway
 2,0x85,0x27,谷町九丁目,Tanimachikyūchōme,5号,#5,大阪市交通局,Osaka Subway
 2,0x85,0x29,鶴橋,Tsuruhashi,5号,#5,大阪市交通局,Osaka Subway
@@ -4679,7 +4701,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0x86,0x2A,天下茶屋,Tengachaya,6号,#6,大阪市交通局,Osaka Subway
 2,0x87,0x07,門真南,Kadomaminami,7号,#7,大阪市交通局,Osaka Subway
 2,0x87,0x08,鶴見緑地,Tsurumiryokuchi,7号,#7,大阪市交通局,Osaka Subway
-2,0x87,0x0A,横堤,Yokodzutsumi,7号,#7,大阪市交通局,Osaka Subway
+2,0x87,0x0A,横堤,Yokozutsumi,7号,#7,大阪市交通局,Osaka Subway
 2,0x87,0x0B,今福鶴見,Imafukutsurumi,7号,#7,大阪市交通局,Osaka Subway
 2,0x87,0x0C,蒲生四丁目,Gamouyonchōme,7号,#7,大阪市交通局,Osaka Subway
 2,0x87,0x0E,京橋,Kyobashi,7号,#7,大阪市交通局,Osaka Subway
@@ -4777,7 +4799,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0x93,0x19,鳴尾,Naruo,本,Hon,阪神電気鉄道,Hanshin Electric Railway
 2,0x93,0x1B,甲子園,Kōshien,本,Hon,阪神電気鉄道,Hanshin Electric Railway
 2,0x93,0x1D,久寿川,Kyūjukawa,本,Hon,阪神電気鉄道,Hanshin Electric Railway
-2,0x93,0x1E,今津,Imadzu,本,Hon,阪神電気鉄道,Hanshin Electric Railway
+2,0x93,0x1E,今津,Imazu,本,Hon,阪神電気鉄道,Hanshin Electric Railway
 2,0x93,0x21,西宮,Nishinomiya,本,Hon,阪神電気鉄道,Hanshin Electric Railway
 2,0x93,0x23,香櫨園,Kōroen,本,Hon,阪神電気鉄道,Hanshin Electric Railway
 2,0x93,0x25,打出,Uchide,本,Hon,阪神電気鉄道,Hanshin Electric Railway
@@ -4795,11 +4817,11 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0x93,0x3A,春日野道,Kasuganomichi,本,Hon,阪神電気鉄道,Hanshin Electric Railway
 2,0x93,0x3C,三宮,Sannomiya,本,Hon,阪神電気鉄道,Hanshin Electric Railway
 2,0x93,0x3E,元町,Motomachi,本,Hon,阪神電気鉄道,Hanshin Electric Railway
-2,0x94,0x01,大阪難波,Ōsakananba,阪神なんば,HanshinNanba,阪神電気鉄道,Hanshin Electric Railway
-2,0x94,0x03,桜川,Sakuragawa,阪神なんば,HanshinNanba,阪神電気鉄道,Hanshin Electric Railway
-2,0x94,0x04,桜川,Sakuragawa,阪神なんば,HanshinNanba,阪神電気鉄道,Hanshin Electric Railway
-2,0x94,0x04,ドーム前,Dome,阪神なんば,HanshinNanba,阪神電気鉄道,Hanshin Electric Railway
-2,0x94,0x05,九条,Kujō,阪神なんば,HanshinNanba,阪神電気鉄道,Hanshin Electric Railway
+2,0x94,0x01,大阪難波,ŌsakaNamba,阪神なんば,HanshinNamba,阪神電気鉄道,Hanshin Electric Railway
+2,0x94,0x03,桜川,Sakuragawa,阪神なんば,HanshinNamba,阪神電気鉄道,Hanshin Electric Railway
+2,0x94,0x04,桜川,Sakuragawa,阪神なんば,HanshinNamba,阪神電気鉄道,Hanshin Electric Railway
+2,0x94,0x04,ドーム前,Dome,阪神なんば,HanshinNamba,阪神電気鉄道,Hanshin Electric Railway
+2,0x94,0x05,九条,Kujō,阪神なんば,HanshinNamba,阪神電気鉄道,Hanshin Electric Railway
 2,0x94,0x07,西九条,Nishikujō,西大阪,Nishiōsaka,阪神電気鉄道,Hanshin Electric Railway
 2,0x94,0x08,千鳥橋,Chidori-bashi,西大阪,Nishiōsaka,阪神電気鉄道,Hanshin Electric Railway
 2,0x94,0x09,伝法,Denbō,西大阪,Nishiōsaka,阪神電気鉄道,Hanshin Electric Railway
@@ -4824,25 +4846,25 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0x9D,0x1E,王子公園,Ōjikōen,神戸本,Kōbehon,阪急電鉄,Hankyu
 2,0x9D,0x20,春日野道,Kasuganomichi,神戸本,Kōbehon,阪急電鉄,Hankyu
 2,0x9D,0x22,三宮,Sannomiya,神戸本,Kōbehon,阪急電鉄,Hankyu
-2,0x9E,0x01,梅田,Umeda,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x03,中津,Nakatsu,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x05,十三,Jūzō,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x07,三国,Sangoku,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x09,庄内,Shōnai,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x0B,服部,Hattori,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x0D,曽根,Sone,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x0F,岡町,Okamachi,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x11,豊中,Toyonaka,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x13,蛍池,Hotarugaike,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x15,石橋,Ishibashi,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x17,池田,Ikeda,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x19,川西能勢口,Kawanishinoseguchi,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x1B,雲雀丘花屋敷,HibarigaokaHanayashiki,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x1D,山本,Yamamoto,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x1F,中山,Nakayama,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x21,売布神社,Mefujinja,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x23,清荒神,Kiyoshikōjin,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
-2,0x9E,0x25,宝塚,Takaradzuka,宝塚本,Takaradzukahon,阪急電鉄,Hankyu
+2,0x9E,0x01,梅田,Umeda,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x03,中津,Nakatsu,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x05,十三,Jūzō,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x07,三国,Sangoku,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x09,庄内,Shōnai,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x0B,服部,Hattori,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x0D,曽根,Sone,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x0F,岡町,Okamachi,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x11,豊中,Toyonaka,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x13,蛍池,Hotarugaike,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x15,石橋,Ishibashi,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x17,池田,Ikeda,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x19,川西能勢口,Kawanishinoseguchi,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x1B,雲雀丘花屋敷,HibarigaokaHanayashiki,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x1D,山本,Yamamoto,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x1F,中山,Nakayama,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x21,売布神社,Mefujinja,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x23,清荒神,Kiyoshikōjin,宝塚本,Takarazukahon,阪急電鉄,Hankyu
+2,0x9E,0x25,宝塚,Takarazuka,宝塚本,Takarazukahon,阪急電鉄,Hankyu
 2,0x9F,0x01,梅田,Umeda,京都本,Kyōto-pon,阪急電鉄,Hankyu
 2,0x9F,0x05,十三,Jūzō,京都本,Kyōto-pon,阪急電鉄,Hankyu
 2,0x9F,0x07,南方,Nanpō,京都本,Kyōto-pon,阪急電鉄,Hankyu
@@ -4874,16 +4896,16 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xA0,0x0F,稲野,Inano,伊丹,Itami,阪急電鉄,Hankyu
 2,0xA0,0x11,新伊丹,Shinitami,伊丹,Itami,阪急電鉄,Hankyu
 2,0xA0,0x13,伊丹,Itami,伊丹,Itami,阪急電鉄,Hankyu
-2,0xA1,0x0E,今津,Imadzu,今津,Imadzu,阪急電鉄,Hankyu
-2,0xA1,0x10,阪神国道,Hanshinkokudō,今津,Imadzu,阪急電鉄,Hankyu
-2,0xA1,0x12,西宮北口,Nishinomiyakitaguchi,今津,Imadzu,阪急電鉄,Hankyu
-2,0xA1,0x14,門戸厄神,Montoyakujin,今津,Imadzu,阪急電鉄,Hankyu
-2,0xA1,0x16,甲東園,Kōtōen,今津,Imadzu,阪急電鉄,Hankyu
-2,0xA1,0x18,仁川,Nigawa,今津,Imadzu,阪急電鉄,Hankyu
-2,0xA1,0x1A,小林,Kobayashi,今津,Imadzu,阪急電鉄,Hankyu
-2,0xA1,0x1C,逆瀬川,Sakasegawa,今津,Imadzu,阪急電鉄,Hankyu
-2,0xA1,0x1E,宝塚南口,Takaradzukaminamiguchi,今津,Imadzu,阪急電鉄,Hankyu
-2,0xA1,0x20,宝塚,Takaradzuka,今津,Imadzu,阪急電鉄,Hankyu
+2,0xA1,0x0E,今津,Imazu,今津,Imazu,阪急電鉄,Hankyu
+2,0xA1,0x10,阪神国道,Hanshinkokudō,今津,Imazu,阪急電鉄,Hankyu
+2,0xA1,0x12,西宮北口,Nishinomiyakitaguchi,今津,Imazu,阪急電鉄,Hankyu
+2,0xA1,0x14,門戸厄神,Montoyakujin,今津,Imazu,阪急電鉄,Hankyu
+2,0xA1,0x16,甲東園,Kōtōen,今津,Imazu,阪急電鉄,Hankyu
+2,0xA1,0x18,仁川,Nigawa,今津,Imazu,阪急電鉄,Hankyu
+2,0xA1,0x1A,小林,Kobayashi,今津,Imazu,阪急電鉄,Hankyu
+2,0xA1,0x1C,逆瀬川,Sakasegawa,今津,Imazu,阪急電鉄,Hankyu
+2,0xA1,0x1E,宝塚南口,Takarazukaminamiguchi,今津,Imazu,阪急電鉄,Hankyu
+2,0xA1,0x20,宝塚,Takarazuka,今津,Imazu,阪急電鉄,Hankyu
 2,0xA2,0x14,夙川,Shukugawa,甲陽,Kōyō,阪急電鉄,Hankyu
 2,0xA2,0x16,苦楽園口,Kurakuenguchi,甲陽,Kōyō,阪急電鉄,Hankyu
 2,0xA2,0x18,甲陽園,Kōyōen,甲陽,Kōyō,阪急電鉄,Hankyu
@@ -4928,7 +4950,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xAD,0x1B,絹延橋,Kinunobebashi,妙見,Myōken,能勢電鉄,Nosé Electric Railway
 2,0xAD,0x1D,滝山,Takiyama,妙見,Myōken,能勢電鉄,Nosé Electric Railway
 2,0xAD,0x1F,鶯の森,Uguisunomori,妙見,Myōken,能勢電鉄,Nosé Electric Railway
-2,0xAD,0x21,鼓滝,Tsudzumigadaki,妙見,Myōken,能勢電鉄,Nosé Electric Railway
+2,0xAD,0x21,鼓滝,Tsuzumigadaki,妙見,Myōken,能勢電鉄,Nosé Electric Railway
 2,0xAD,0x23,多田,Tada,妙見,Myōken,能勢電鉄,Nosé Electric Railway
 2,0xAD,0x25,平野,Heiya,妙見,Myōken,能勢電鉄,Nosé Electric Railway
 2,0xAD,0x27,一の鳥居,Ichinotorii,妙見,Myōken,能勢電鉄,Nosé Electric Railway
@@ -4940,7 +4962,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xAD,0x32,妙見口,Myōkenguchi,妙見,Myōken,能勢電鉄,Nosé Electric Railway
 2,0xAE,0x2B,山下,Yamashita,日生,Nissei,能勢電鉄,Nosé Electric Railway
 2,0xAE,0x2F,日生中央,Nisseichūō,日生,Nissei,能勢電鉄,Nosé Electric Railway
-2,0xB1,0x01,難波,Nanba,南海,Nankai,南海電気鉄道,Nankai Electric Railway
+2,0xB1,0x01,難波,Namba,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x03,今宮戎,Imamiyaebisu,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x05,新今宮,Shinimamiya,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x07,萩ノ茶屋,Hagi tea house,南海,Nankai,南海電気鉄道,Nankai Electric Railway
@@ -4952,7 +4974,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xB1,0x15,七道,Shichidō,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x17,堺,Sakai,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x19,湊,Minato,南海,Nankai,南海電気鉄道,Nankai Electric Railway
-2,0xB1,0x1B,石津川,Ishidzugawa,南海,Nankai,南海電気鉄道,Nankai Electric Railway
+2,0xB1,0x1B,石津川,Ishizugawa,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x1D,諏訪ノ森,Suwanomori,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x1F,浜寺公園,Hamaderakōen,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x21,羽衣,Hagoromo,南海,Nankai,南海電気鉄道,Nankai Electric Railway
@@ -4965,7 +4987,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xB1,0x2F,和泉大宮,Izumiōmiya,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x31,岸和田,Kishiwada,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x33,蛸地蔵,Takojizō,南海,Nankai,南海電気鉄道,Nankai Electric Railway
-2,0xB1,0x35,貝塚,Kaidzuka,南海,Nankai,南海電気鉄道,Nankai Electric Railway
+2,0xB1,0x35,貝塚,Kaizuka,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x37,二色浜,Nishikinohama,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x39,鶴原,Tsuruhara,南海,Nankai,南海電気鉄道,Nankai Electric Railway
 2,0xB1,0x3B,井原里,Iharasato,南海,Nankai,南海電気鉄道,Nankai Electric Railway
@@ -4986,11 +5008,11 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xB1,0x5D,和歌山港,Wakayamakō,和歌山港,Wakayamakō,南海電気鉄道,Nankai Electric Railway
 2,0xB2,0x01,汐見橋,Shiomibashi,汐見橋,Shiomibashi,南海電気鉄道,Nankai Electric Railway
 2,0xB2,0x03,芦原町,Ashiharachō,汐見橋,Shiomibashi,南海電気鉄道,Nankai Electric Railway
-2,0xB2,0x05,木津川,Kidzugawa,汐見橋,Shiomibashi,南海電気鉄道,Nankai Electric Railway
+2,0xB2,0x05,木津川,Kizugawa,汐見橋,Shiomibashi,南海電気鉄道,Nankai Electric Railway
 2,0xB2,0x07,津守,Tsumori,汐見橋,Shiomibashi,南海電気鉄道,Nankai Electric Railway
 2,0xB2,0x09,西天下茶屋,Nishitengadjaya,汐見橋,Shiomibashi,南海電気鉄道,Nankai Electric Railway
 2,0xB2,0x0B,岸里玉出,Kishinosatotamade,高野,Takano,南海電気鉄道,Nankai Electric Railway
-2,0xB2,0x0D,帝塚山,Tedzukayama,高野,Takano,南海電気鉄道,Nankai Electric Railway
+2,0xB2,0x0D,帝塚山,Tezukayama,高野,Takano,南海電気鉄道,Nankai Electric Railway
 2,0xB2,0x0F,住吉東,Sumiyoshihigashi,高野,Takano,南海電気鉄道,Nankai Electric Railway
 2,0xB2,0x11,沢ノ町,Swamp town,高野,Takano,南海電気鉄道,Nankai Electric Railway
 2,0xB2,0x13,我孫子前,Abikomae,高野,Takano,南海電気鉄道,Nankai Electric Railway
@@ -5049,8 +5071,8 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xBA,0x6D,栂・美木多,Tsugamikita,泉北高速鉄道,Senbokukōsokutetsudō,大阪府都市開発,Osaka Prefectural Urban Development Co.
 2,0xBA,0x6F,光明池,Kōmyōike,泉北高速鉄道,Senbokukōsokutetsudō,大阪府都市開発,Osaka Prefectural Urban Development Co.
 2,0xBA,0x71,和泉中央,IzumiChūō,泉北高速鉄道,Senbokukōsokutetsudō,大阪府都市開発,Osaka Prefectural Urban Development Co.
-2,0xC2,0x01,貝塚,Kaidzuka,水間,Mizuma,水間鉄道,Mizuma Railway
-2,0xC2,0x05,貝塚市役所前,Kaidzukashiyakushomae,水間,Mizuma,水間鉄道,Mizuma Railway
+2,0xC2,0x01,貝塚,Kaizuka,水間,Mizuma,水間鉄道,Mizuma Railway
+2,0xC2,0x05,貝塚市役所前,Kaizukashiyakushomae,水間,Mizuma,水間鉄道,Mizuma Railway
 2,0xC2,0x07,近義の里,KinYoshinosato,水間,Mizuma,水間鉄道,Mizuma Railway
 2,0xC2,0x09,石才,Ishizai,水間,Mizuma,水間鉄道,Mizuma Railway
 2,0xC2,0x0B,清児,Sechigo,水間,Mizuma,水間鉄道,Mizuma Railway
@@ -5112,7 +5134,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xC6,0x64,宮之阪,Miyanosaka,交野,Katano,京阪電気鉄道,Keihan Electric Railway
 2,0xC6,0x66,星ヶ丘,Hoshigaoka,交野,Katano,京阪電気鉄道,Keihan Electric Railway
 2,0xC6,0x68,村野,Murano,交野,Katano,京阪電気鉄道,Keihan Electric Railway
-2,0xC6,0x6A,郡津,Kōdzu,交野,Katano,京阪電気鉄道,Keihan Electric Railway
+2,0xC6,0x6A,郡津,Kōzu,交野,Katano,京阪電気鉄道,Keihan Electric Railway
 2,0xC6,0x6C,交野市,Kōnoshi,交野,Katano,京阪電気鉄道,Keihan Electric Railway
 2,0xC6,0x6E,河内森,Kawachimori,交野,Katano,京阪電気鉄道,Keihan Electric Railway
 2,0xC6,0x70,私市,Kisaichi,交野,Katano,京阪電気鉄道,Keihan Electric Railway
@@ -5137,7 +5159,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xC9,0xA2,膳所本町,Zezehonmachi,石山坂本,Ishiyamasakamoto,京阪電気鉄道,Keihan Electric Railway
 2,0xC9,0xA4,中ノ庄,Nakanoshō,石山坂本,Ishiyamasakamoto,京阪電気鉄道,Keihan Electric Railway
 2,0xC9,0xA6,瓦ヶ浜,Kawaragahama,石山坂本,Ishiyamasakamoto,京阪電気鉄道,Keihan Electric Railway
-2,0xC9,0xA8,粟津,Awadzu,石山坂本,Ishiyamasakamoto,京阪電気鉄道,Keihan Electric Railway
+2,0xC9,0xA8,粟津,Awazu,石山坂本,Ishiyamasakamoto,京阪電気鉄道,Keihan Electric Railway
 2,0xC9,0xAA,京阪石山,Keihanishiyama,石山坂本,Ishiyamasakamoto,京阪電気鉄道,Keihan Electric Railway
 2,0xC9,0xAC,唐橋前,Karahashimae,石山坂本,Ishiyamasakamoto,京阪電気鉄道,Keihan Electric Railway
 2,0xC9,0xAE,石山寺,Ishiyamadera,石山坂本,Ishiyamasakamoto,京阪電気鉄道,Keihan Electric Railway
@@ -5184,7 +5206,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xD6,0x5C,鈴蘭台西口,Suzurandainishikuchi,粟生,Aou,神戸電鉄,Kobe Electric Railway
 2,0xD6,0x5D,西鈴蘭台,Nishisuzuran-dai,粟生,Aou,神戸電鉄,Kobe Electric Railway
 2,0xD6,0x5F,藍那,Aina,粟生,Aou,神戸電鉄,Kobe Electric Railway
-2,0xD6,0x62,木津,Kidzu,粟生,Aou,神戸電鉄,Kobe Electric Railway
+2,0xD6,0x62,木津,Kizu,粟生,Aou,神戸電鉄,Kobe Electric Railway
 2,0xD6,0x64,木幡,Kohata,粟生,Aou,神戸電鉄,Kobe Electric Railway
 2,0xD6,0x66,栄,Sakae,粟生,Aou,神戸電鉄,Kobe Electric Railway
 2,0xD6,0x68,押部谷,Oshibedani,粟生,Aou,神戸電鉄,Kobe Electric Railway
@@ -5310,10 +5332,10 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xE6,0x03,近鉄新庄,Kintetsushinjō,御所,Gosho,近畿日本鉄道,Kintetsu
 2,0xE6,0x04,忍海,Oshimi,御所,Gosho,近畿日本鉄道,Kintetsu
 2,0xE6,0x05,近鉄御所,Kintetsugose,御所,Gosho,近畿日本鉄道,Kintetsu
-2,0xE7,0x01,近鉄難波,Kintetsunanba,難波,Nanba,近畿日本鉄道,Kintetsu
-2,0xE7,0x01,大阪難波,Ōsakananba,難波,Nanba,近畿日本鉄道,Kintetsu
-2,0xE7,0x01,大阪難波,Ōsakananba,難波,Nanba,近畿日本鉄道,Kintetsu
-2,0xE7,0x02,近鉄日本橋,KintetsuNihonbashi,難波,Nanba,近畿日本鉄道,Kintetsu
+2,0xE7,0x01,近鉄難波,KintetsuNamba,難波,Namba,近畿日本鉄道,Kintetsu
+2,0xE7,0x01,大阪難波,ŌsakaNamba,難波,Namba,近畿日本鉄道,Kintetsu
+2,0xE7,0x01,大阪難波,ŌsakaNamba,難波,Namba,近畿日本鉄道,Kintetsu
+2,0xE7,0x02,近鉄日本橋,KintetsuNihonbashi,難波,Namba,近畿日本鉄道,Kintetsu
 2,0xE7,0x03,上本町,Uehonmachi,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x03,大阪上本町,Ōsakauehonmachi,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x03,大阪上本町,Ōsakauehonmachi,大阪,Ōsaka,近畿日本鉄道,Kintetsu
@@ -5339,7 +5361,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xE7,0x1C,五位堂,Goidō,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x1E,築山,Tsukiyama,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x1F,大和高田,Yamatotakada,大阪,Ōsaka,近畿日本鉄道,Kintetsu
-2,0xE7,0x21,松塚,Matsudzuka,大阪,Ōsaka,近畿日本鉄道,Kintetsu
+2,0xE7,0x21,松塚,Matsuzuka,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x22,真菅,Masuga,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x24,大和八木,Yamatohachiboku,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x26,耳成,Miminashi,大阪,Ōsaka,近畿日本鉄道,Kintetsu
@@ -5356,7 +5378,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xE7,0x42,美旗,Mihata,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x44,伊賀神戸,Igakanbe,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x46,青山町,Aoyama-chō,大阪,Ōsaka,近畿日本鉄道,Kintetsu
-2,0xE7,0x48,伊賀上津,Igakōdzu,大阪,Ōsaka,近畿日本鉄道,Kintetsu
+2,0xE7,0x48,伊賀上津,Igakōzu,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x4C,西青山,Nishiaoyama,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x4F,東青山,Higashiaoyama,大阪,Ōsaka,近畿日本鉄道,Kintetsu
 2,0xE7,0x54,榊原温泉口,Sakakibaraonsenkuchi,大阪,Ōsaka,近畿日本鉄道,Kintetsu
@@ -5400,10 +5422,10 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xE9,0x13,新田辺,ShinTanabe,京都,Kyōto,近畿日本鉄道,Kintetsu
 2,0xE9,0x14,興戸,Kōdo,京都,Kyōto,近畿日本鉄道,Kintetsu
 2,0xE9,0x15,三山木,Miyamaki,京都,Kyōto,近畿日本鉄道,Kintetsu
-2,0xE9,0x16,近鉄宮津,Kintetsumiyadzu,京都,Kyōto,近畿日本鉄道,Kintetsu
+2,0xE9,0x16,近鉄宮津,Kintetsumiyazu,京都,Kyōto,近畿日本鉄道,Kintetsu
 2,0xE9,0x17,狛田,Komada,京都,Kyōto,近畿日本鉄道,Kintetsu
 2,0xE9,0x19,新祝園,Shinhōsono,京都,Kyōto,近畿日本鉄道,Kintetsu
-2,0xE9,0x1A,木津川台,Kidzugawadai,京都,Kyōto,近畿日本鉄道,Kintetsu
+2,0xE9,0x1A,木津川台,Kizugawadai,京都,Kyōto,近畿日本鉄道,Kintetsu
 2,0xE9,0x1B,山田川,Yamadagawa,京都,Kyōto,近畿日本鉄道,Kintetsu
 2,0xE9,0x1C,高の原,Takanohara,京都,Kyōto,近畿日本鉄道,Kintetsu
 2,0xE9,0x1E,平城,Hirajiro,京都,Kyōto,近畿日本鉄道,Kintetsu
@@ -5486,7 +5508,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xEF,0x2C,伊勢若松,IseWakamatsu,名古屋,Nagoya,近畿日本鉄道,Kintetsu
 2,0xEF,0x2E,千代崎,Chiyozaki,名古屋,Nagoya,近畿日本鉄道,Kintetsu
 2,0xEF,0x30,白子,Shirako,名古屋,Nagoya,近畿日本鉄道,Kintetsu
-2,0xEF,0x31,鼓ヶ浦,Tsudzumigaura,名古屋,Nagoya,近畿日本鉄道,Kintetsu
+2,0xEF,0x31,鼓ヶ浦,Tsuzumigaura,名古屋,Nagoya,近畿日本鉄道,Kintetsu
 2,0xEF,0x33,磯山,Isoyama,名古屋,Nagoya,近畿日本鉄道,Kintetsu
 2,0xEF,0x35,千里,Senri,名古屋,Nagoya,近畿日本鉄道,Kintetsu
 2,0xEF,0x37,豊津上野,Toyotsuueno,名古屋,Nagoya,近畿日本鉄道,Kintetsu
@@ -5732,7 +5754,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 3,0xC1,0x03,厚中問屋,Atsunakatonya,宮福,Miyafuku,北近畿タンゴ鉄道,Kitakinki Tango Railway
 3,0xC1,0x05,荒河かしの木台,Aragakashinokidai,宮福,Miyafuku,北近畿タンゴ鉄道,Kitakinki Tango Railway
 3,0xC1,0x07,牧,Maki,宮福,Miyafuku,北近畿タンゴ鉄道,Kitakinki Tango Railway
-3,0xC1,0x09,下天津,Shimoamadzu,宮福,Miyafuku,北近畿タンゴ鉄道,Kitakinki Tango Railway
+3,0xC1,0x09,下天津,Shimoamazu,宮福,Miyafuku,北近畿タンゴ鉄道,Kitakinki Tango Railway
 3,0xC1,0x0B,公庄,Gujō,宮福,Miyafuku,北近畿タンゴ鉄道,Kitakinki Tango Railway
 3,0xC1,0x0D,大江,Ōe,宮福,Miyafuku,北近畿タンゴ鉄道,Kitakinki Tango Railway
 3,0xC3,0x01,高松築港,Takamatsuchikkō,琴平,Kotohira,高松琴平電気鉄道,Takamatsu Kotohira Electric Railway
@@ -5801,22 +5823,22 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 3,0xCB,0x0F,本巣,Motosu,樽見鉄道,Tarumitetsudō,樽見鉄道,Tarumi Railway
 3,0xCB,0x10,織部,Oribe,樽見鉄道,Tarumitetsudō,樽見鉄道,Tarumi Railway
 3,0xCB,0x11,木知原,Kochibora,樽見鉄道,Tarumitetsudō,樽見鉄道,Tarumi Railway
-3,0xD6,0x33,津屋崎,Tsuyazaki,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x35,宮地岳,Miyajidake,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x37,西鉄福間,Nishitetsufukuma,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x39,花見,Hanami,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x3B,西鉄古賀,Nishitetsukoga,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x3D,古賀ゴルフ場前,Kogagorufujōmae,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x3F,西鉄新宮,Nishitetsushingū,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x41,三苫,Mitoma,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x43,和白,Wajiro,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x45,唐の原,Tōnoharu,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x47,香椎花園前,Kashīkaenmae,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x49,西鉄香椎,Nishitetsukashī,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x4B,香椎宮前,Kashīmiyamae,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x4D,西鉄千早,Nishitetsuchihaya,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x4F,名島,Najima,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
-3,0xD6,0x51,貝塚,Kaidzuka,貝塚,Kaidzuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x33,津屋崎,Tsuyazaki,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x35,宮地岳,Miyajidake,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x37,西鉄福間,Nishitetsufukuma,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x39,花見,Hanami,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x3B,西鉄古賀,Nishitetsukoga,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x3D,古賀ゴルフ場前,Kogagorufujōmae,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x3F,西鉄新宮,Nishitetsushingū,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x41,三苫,Mitoma,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x43,和白,Wajiro,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x45,唐の原,Tōnoharu,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x47,香椎花園前,Kashīkaenmae,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x49,西鉄香椎,Nishitetsukashī,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x4B,香椎宮前,Kashīmiyamae,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x4D,西鉄千早,Nishitetsuchihaya,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x4F,名島,Najima,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
+3,0xD6,0x51,貝塚,Kaizuka,貝塚,Kaizuka,西日本鉄道,Nishi-Nippon Railroad
 3,0xD7,0x65,西鉄福岡(天神),Nishitetsufukuoka(tenjin),天神大牟田線,Tenjinōmutasen,西日本鉄道,Nishi-Nippon Railroad
 3,0xD7,0x65,西鉄福岡(天神),Nishitetsufukuoka(tenjin),天神大牟田,TenjinŌmuta,西日本鉄道,Nishi-Nippon Railroad
 3,0xD7,0x67,薬院,Yakuin,天神大牟田,TenjinŌmuta,西日本鉄道,Nishi-Nippon Railroad
@@ -5883,7 +5905,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 3,0xE8,0x07,馬出九大病院前,Maidashikyūdaibyōinmae,2号,#2,福岡市交通局,Fukuoka Subway
 3,0xE8,0x09,箱崎宮前,Hakozakimiyamae,2号,#2,福岡市交通局,Fukuoka Subway
 3,0xE8,0x0B,箱崎九大前,Hakozakikyūdaimae,2号,#2,福岡市交通局,Fukuoka Subway
-3,0xE8,0x0D,貝塚,Kaidzuka,2号,#2,福岡市交通局,Fukuoka Subway
+3,0xE8,0x0D,貝塚,Kaizuka,2号,#2,福岡市交通局,Fukuoka Subway
 3,0xE9,0x01,橋本,Hashimoto,3号,#3,福岡市交通局,Fukuoka Subway
 3,0xE9,0x03,次郎丸,Jirōmaru,3号,#3,福岡市交通局,Fukuoka Subway
 3,0xE9,0x05,賀茂,Kamo,3号,#3,福岡市交通局,Fukuoka Subway
