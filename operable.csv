@@ -2051,7 +2051,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x40,0x39,アスモ前,Asumomae,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
 0,0x40,0x3B,新所原,Shinjohara,天竜浜名湖,Tenryūhamanako,天竜浜名湖鉄道,Tenryu Hamanako Railway
 0,0x41,0x02,船町,Funamachi,飯田,Īda,東海旅客鉄道,JR Central
-0,0x41,0x03,下地,Shitaji,飯田,Īda,東海旅客鉄道,JR Central
+0,0x41,0x03,下地,Shimoji,飯田,Īda,東海旅客鉄道,JR Central
 0,0x41,0x04,小坂井,Kozakai,飯田,Īda,東海旅客鉄道,JR Central
 0,0x41,0x06,牛久保,Ushikubo,飯田,Īda,東海旅客鉄道,JR Central
 0,0x41,0x07,豊川,Toyokawa,飯田,Īda,東海旅客鉄道,JR Central
@@ -2108,8 +2108,17 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x44,0x0B,坂祝,Sakahogi,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x0C,美濃太田,Minoōta,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x14,白川口,Shirakawaguchi,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x15,鹫原号志站,SignalStation,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x16,下油井,Shimoyui,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x17,飛騨金山,HidaKanayama,高山本,KōYamamoto,東海旅客鉄道,JR Central
-0,0x44,0x1A,下呂,Gero,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x18,福来号志站,SignalStation,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x19,烧石,Yakeishi,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x1A,少野号志站,SignalStation,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x1B,下呂,Gero,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x1C,禅昌寺,Zenshoji,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x1D,飞驒萩原,Hida-Hagiwara,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x1E,上吕,Joro,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x1F,飞驒宫田,Hida-Miyada,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x20,飛騨小坂,Hidaosaka,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x21,渚,Nagisa,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x22,久々野,Kuguno,高山本,KōYamamoto,東海旅客鉄道,JR Central
