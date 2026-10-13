@@ -1,0 +1,52 @@
+card               | type_byte | cap_byte | cap_prefix         
+-------------------|-----------|----------|--------------------
+hayakaken_yellow   | 0x01      | 0x14     | 1049447d 14 0000 01
+hayakaken          | 0x01      | 0x14     | 105c0fd6 14 0000 01
+
+iruca              | 0x01      | 0x14     | 10456d18 14 0000 01
+
+aopass             | 0x04      | 0x08     | 4387dcf8 08 0000 04
+
+suica_gen5         | 0x04      | 0x08     | 4470db3e 08 0000 04
+suica_gen5         | 0x04      | 0x08     | 4787bba1 08 0000 04
+suica_gen5         | 0x04      | 0x08     | 47939c91 08 0000 04
+
+suica_gen5_rinkai  | 0x04      | 0x08     | 4478dfc6 08 0000 04
+suica_gen5_rinkai  | 0x04      | 0x08     | 47876ca8 08 0000 04
+
+suica_welcome      | 0x04      | 0x08     | 4174ed2b 08 0000 04
+suica_welcome      | 0x04      | 0x08     | 4174ef9e 08 0000 04
+suica_welcome      | 0x04      | 0x08     | 4174efa2 08 0000 04
+suica_welcome      | 0x04      | 0x08     | 4174efa3 08 0000 04
+suica_welcome      | 0x04      | 0x08     | 4174efdb 08 0000 04
+suica_welcome      | 0x04      | 0x08     | 41936511 08 0000 04
+suica_welcome      | 0x04      | 0x08     | 43988c05 08 0000 04
+
+sugoca_debut       | 0x50      | 0x08     | 50283098 08 2000 50
+sugoca_mono        | 0x50      | 0x08     | 5134ac6e 08 2000 50
+sugoca_mono        | 0x50      | 0x08     | 513496fb 08 2000 50
+
+kumamon            | 0x50      | 0x14     | 50a9cd39 14 a000 50
+
+n_plus_t_card      | 0x50      | 0x08     | 50f3b724 08 f000 50
+
+waon_bear          | 0x70      | 0x14     | 73825f2d 14 1000 70
+waon_castle        | 0x70      | 0x14     | 73973b8b 14 1000 70
+waon_miku          | 0x70      | 0x14     | 73a0f3a1 14 1000 70
+waon_night         | 0x70      | 0x14     | 737a4850 14 1000 70
+waon_seal          | 0x70      | 0x14     | 739fd273 14 1000 70
+waon               | 0x70      | 0x14     | 72cb0741 14 1000 70
+
+okica              | 0x71      | 0x04     | 7390e57b 04 a500 71
+okica              | 0x71      | 0x04     | 73919e40 04 a500 71
+
+pasmo              | 0xf1      | 0x08     | fc98b10d 08 0000 f1
+pasmo              | 0xf1      | 0x08     | fa1c3e7f 08 0000 f1
+pasmo              | 0xf1      | 0x08     | fc37194c 08 0000 f1
+pasmo_passport     | 0xf1      | 0x08     | f925b967 08 0000 f1
+
+manaca             | 0xf4      | 0x10     | f4353dba 10 0000 f4
+manaca_do          | 0xf4      | 0x10     | f47adfbe 10 0000 f4
+
+manaca_ustar       | 0xf5      | 0x10     | f577f446 10 0000 f5
+manaca_ustar       | 0xf5      | 0x10     | f5187f55 10 0000 f5

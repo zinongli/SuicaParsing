@@ -87,3 +87,46 @@ PA23 10435423
 FC 37 19 4C 08 00 00 F1 01 00 00 00 00 00 00 00
 
 
+
+
+card               | cap_byte | cap_prefix          | dir | data
+-------------------|----------|---------------------|-----|-----
+okica              | 0x04     | 7390e57b 04 a500 71 |   8 |    3
+okica              | 0x04     | 73919E40 04 A500 71 
+aopass             | 0x08     | 4387dcf8 08 0000 04 |  16 |    6
+pasmo              | 0x08     | fc98b10d 08 0000 f1 |  16 |    6
+pasmo              | 0x08     | FA1C3E7F 08 0000 F1 
+pasmo              | 0x08     | FC37194C 08 0000 F1 
+pasmo_passport     | 0x08     | F925B967 08 0000 F1  
+sugoca_debut       | 0x08     | 50283098 08 2000 50 |  16 |    6
+sugoca_mono        | 0x08     | 5134ac6e 08 2000 50 |  16 |    6
+sugoca_mono        | 0x08     | 513496FB 08 2000 50 
+suica_gen5         | 0x08     | 47939c91 08 0000 04 |  16 |    6
+suica_gen5         | 0x08     | 4470DB3E 08 0000 04 
+suica_gen5         | 0x08     | 4787BBA1 08 0000 04 
+suica_gen5         | 0x08     | 47939C91 08 0000 04 
+suica_gen5_rinkai  | 0x08     | 4478DFC6 08 0000 04 
+suica_gen5_rinkai  | 0x08     | 47876CA8 08 0000 04 
+suica_gen5_rinkai  | 0x08     | 47876ca8 08 0000 04 |  16 |    6
+suica_welcome      | 0x08     | 4174ED2B 08 0000 04 
+suica_welcome      | 0x08     | 4174EF9E 08 0000 04 
+suica_welcome      | 0x08     | 4174EFA2 08 0000 04 
+suica_welcome      | 0x08     | 4174EFA3 08 0000 04 
+suica_welcome      | 0x08     | 4174EFDB 08 0000 04 
+suica_welcome      | 0x08     | 43988C05 08 0000 04 
+suica_welcome      | 0x08     | 41936511 08 0000 04 |  16 |    6
+n_plus_t_card      | 0x08     | 50F3B724 08 F000 50 
+manaca             | 0x10     | f4353dba 10 0000 f4 |  32 |   12
+manaca_do          | 0x10     | F47ADFBE 10 0000 F4 
+manaca_ustar       | 0x10     | F577F446 10 0000 F5
+manaca_ustar       | 0x10     | f5187f55 10 0000 f5 |  32 |   12
+hayakaken_yellow   | 0x14     | 1049447d 14 0000 01 |  40 |   15
+hayakaken          | 0x14     | 105C0FD6 14 0000 01 
+iruca              | 0x14     | 10456d18 14 0000 01 |  40 |   15
+kumamon            | 0x14     | 50a9cd39 14 a000 50 |  40 |   15
+waon_bear          | 0x14     | 73825f2d 14 1000 70 |  40 |   15
+waon_castle        | 0x14     | 73973b8b 14 1000 70 |  40 |   15
+waon_miku          | 0x14     | 73a0f3a1 14 1000 70 |  40 |   15
+waon_night         | 0x14     | 737a4850 14 1000 70 |  40 |   15
+waon_seal          | 0x14     | 739fd273 14 1000 70 |  40 |   15
+waon               | 0x14     | 72CB0741 14 1000 70 
