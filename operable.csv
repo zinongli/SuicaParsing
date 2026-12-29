@@ -474,6 +474,21 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x04,0x20,松井田,Matsuida,信越本,Shinetsuhon,東日本旅客鉄道,JR East
 0,0x04,0x21,西松井田,Nishimatsuida,信越本,Shinetsuhon,東日本旅客鉄道,JR East
 0,0x04,0x22,横川,Yokokawa,信越本,Shinetsuhon,東日本旅客鉄道,JR East
+0,0x04,0x23,軽井沢,Karuizawa,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x25,中軽井沢,Nakakaruizawa,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x26,信濃追分,Shinanooiwake,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x27,御代田,Miyota,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x28,平原,Heigen,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x2A,小諸,Komoro,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x2B,滋野,Shigeno,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x2C,田中,Tanaka,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x2D,大屋,Ōya,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x2E,上田,Ueda,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x30,西上田,Nishiueda,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x31,坂城,Sakaki,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x32,戸倉,Tokura,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x33,屋代,Yashiro,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
+0,0x04,0x35,篠ノ井,Shinonoi,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
 0,0x04,0x36,川中島,Kawanakajima,信越本,Shinetsuhon,東日本旅客鉄道,JR East
 0,0x04,0x37,安茂里,Amori,信越本,Shinetsuhon,東日本旅客鉄道,JR East
 0,0x04,0x38,長野,Nagano,信越本,Shinetsuhon,東日本旅客鉄道,JR East
@@ -5647,21 +5662,6 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 2,0xFF,0xC9,京コンピュータ前,Computer before Kyoto,ポートアイランド,Port Island,神戸新交通,Kobe New Transit
 2,0xFF,0xC9,ポートアイランド南,South Port Island,ポートアイランド,Port Island,神戸新交通,Kobe New Transit
 2,0xFF,0xCB,神戸空港,Kobekūkō,ポートアイランド,Port Island,神戸新交通,Kobe New Transit
-3,0x04,0x23,軽井沢,Karuizawa,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x25,中軽井沢,Nakakaruizawa,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x26,信濃追分,Shinanooiwake,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x27,御代田,Miyota,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x28,平原,Heigen,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x2A,小諸,Komoro,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x2B,滋野,Shigeno,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x2C,田中,Tanaka,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x2D,大屋,Ōya,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x2E,上田,Ueda,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x30,西上田,Nishiueda,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x31,坂城,Sakaki,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x32,戸倉,Tokura,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x33,屋代,Yashiro,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
-3,0x04,0x35,篠ノ井,Shinonoi,しなの鉄道,Shinanotetsudō,しなの鉄道,Shinano Railway
 3,0x28,0x41,川西,Kawanishi,錦川清流,Nishikigawaseiryū,錦川鉄道,Nishikigawa Railway
 3,0x2D,0x81,槻木,Tsukinoki,阿武隈急行,Abukumakyūkō,阿武隈急行,Abukuma Express
 3,0x2D,0x83,東船岡,Higashifunaoka,阿武隈急行,Abukumakyūkō,阿武隈急行,Abukuma Express
