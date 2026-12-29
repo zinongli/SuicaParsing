@@ -606,14 +606,18 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x06,0x01,門司港,Monjikō,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x02,小森江,Komorie,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x03,門司,Moji,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
+0,0x06,0x04,(貨）北九州貨物ターミナル,Kitakyūshū Freight Terminal,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
+0,0x06,0x05,(貨）東小倉,Higashi-Kokura Freight Terminal,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x06,小倉,Ogura,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x07,西小倉,Nishiogura,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
+0,0x06,0x08,(貨）浜小倉,Hama-Kokura Freight Terminal,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x09,九州工大前,Kyūshūkōdaimae,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x0A,戸畑,Tobata,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x0B,枝光,Edamitsu,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x0C,スペースワールド,Space World,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x0D,八幡,Yahata,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x0E,黒崎,Kurosaki,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
+0,0x06,0x0F,東折尾信号場,Higashi-Orio Yard,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x10,陣原,Jinnoharu,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x11,折尾,Orio,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x12,水巻,Mizumaki,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
@@ -641,24 +645,23 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x06,0x2B,春日,Kasuga,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x2C,大野城,Ōnojō,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x2D,水城,Mizuki,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
-0,0x06,0x2E,都府楼南,Tofurōminami,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
-0,0x06,0x2F,二日市,Futsukaichi,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
+0,0x06,0x2E,太宰府信号場,Dazaifu Signal Yard,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x2F,都府楼南,Tofurōminami,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x30,二日市,Futsukaichi,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
-0,0x06,0x30,天拝山,Tenpaizan,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x31,天拝山,Tenpaizan,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x32,原田,Harada,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x33,けやき台,Keyakidai,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x34,基山,Kiyama,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x35,弥生が丘,Yayoigaoka,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x36,田代,Tashiro,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
-0,0x06,0x37,鳥栖,Tosu,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
+0,0x06,0x37,鳥栖貨物ターミナル,Tosu Freight Terminal,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
+0,0x06,0x38,鳥栖,Tosu,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x39,肥前旭,Hizenasahi,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x3B,久留米,Kurume,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x3D,荒木,Araki,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x3F,西牟田,Nishimuta,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x41,羽犬塚,Hainuzuka,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
-0,0x06,0x43,船小屋,Funagoya,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
+0,0x06,0x43,筑後船小屋,Funagoya,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x45,瀬高,Setaka,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x47,南瀬高,Minamisetaka,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
 0,0x06,0x49,渡瀬,Watarase,鹿児島本,Kagoshimahon,九州旅客鉄道,JR Kyusyu
