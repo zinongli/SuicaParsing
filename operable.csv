@@ -330,7 +330,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x02,0xC9,千曳,Chibiki,東北本,Tōhokuhon,東日本旅客鉄道,JR East
 0,0x02,0xCA,七戸十和田,ShichinoheTowada,東北新幹,TōhokushinMiki,東日本旅客鉄道,JR East
 0,0x02,0xCB,野辺地,Noheji,東北本,Tōhokuhon,東日本旅客鉄道,JR East
-0,0x02,0xCC,狩湯沢,KariYuzawa,東北本,Tōhokuhon,東日本旅客鉄道,JR East
+0,0x02,0xCC,狩場沢,Karibasawa,東北本,Tōhokuhon,東日本旅客鉄道,JR East
 0,0x02,0xCD,清水川,Shimizugawa,東北本,Tōhokuhon,東日本旅客鉄道,JR East
 0,0x02,0xCE,小湊,Kominato,東北本,Tōhokuhon,東日本旅客鉄道,JR East
 0,0x02,0xD0,西平内,Nishihiranai,東北本,Tōhokuhon,東日本旅客鉄道,JR East
@@ -488,7 +488,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x04,0x42,二本木,Nihongi,信越本,Shinetsuhon,東日本旅客鉄道,JR East
 0,0x04,0x44,新井,Arai,信越本,Shinetsuhon,東日本旅客鉄道,JR East
 0,0x04,0x45,北新井,Kitaarai,信越本,Shinetsuhon,東日本旅客鉄道,JR East
-0,0x04,0x46,脇野田,Wakinoda,信越本,Shinetsuhon,東日本旅客鉄道,JR East
+0,0x04,0x46,上越妙高,Jōetsumyōkō,信越本,Shinetsuhon,東日本旅客鉄道,JR East
 0,0x04,0x47,南高田,Minamitakada,信越本,Shinetsuhon,東日本旅客鉄道,JR East
 0,0x04,0x49,高田,Takada,信越本,Shinetsuhon,東日本旅客鉄道,JR East
 0,0x04,0x4A,春日山,Kasugayama,信越本,Shinetsuhon,東日本旅客鉄道,JR East
@@ -555,7 +555,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x05,0x16,天王台,Tennodai,常磐,Jōban,東日本旅客鉄道,JR East
 0,0x05,0x18,取手,Toride,常磐,Jōban,東日本旅客鉄道,JR East
 0,0x05,0x1A,藤代,Fujishiro,常磐,Jōban,東日本旅客鉄道,JR East
-0,0x05,0x1B,佐貫,Sanuki,常磐,Jōban,東日本旅客鉄道,JR East
+0,0x05,0x1B,龍ケ崎市,Ryūgasakishi,常磐,Jōban,東日本旅客鉄道,JR East
 0,0x05,0x1D,牛久,Ushiku,常磐,Jōban,東日本旅客鉄道,JR East
 0,0x05,0x1E,ひたち野うしく,Hitachinoushiku,常磐,Jōban,東日本旅客鉄道,JR East
 0,0x05,0x1F,荒川沖,Arakawaoki,常磐,Jōban,東日本旅客鉄道,JR East
@@ -744,7 +744,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x09,0x18,北鯖江,KitaSabae,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x19,大土呂,Ōtsurugi,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x1A,越前花堂,Echizen-Hanamachi,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
-0,0x09,0x1B,（货）南福井,MinamiFukui,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x1B,（貨）南福井,MinamiFukui,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x1C,福井,Fukui,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x21,芦原温泉,Awaraonsen,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x22,細呂木,Hirayoshi,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
@@ -752,7 +752,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x09,0x24,大聖寺,Daisetsu,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x26,加賀温泉,Kagaonsen,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x37,金沢,Kanazawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
-0,0x09,0x38,（货）金沢货物总站,Kanazawa-Ginkōtai,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x38,（貨）金沢貨物ターミナル,Kanazawa-Ginkōtai,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x39,東金沢,Higashikanazawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x3A,森本,Morimoto,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x3B,津幡,Tsubata,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
@@ -760,12 +760,12 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x09,0x43,越中大門,Etchūdaimon,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x44,小杉,Kosugi,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x48,富山,Toyama,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
-0,0x09,0x49,（货）富山货物,Toyama-Ginkōtai,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x49,（貨）富山貨物,Toyama-Ginkōtai,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x4A,新富山口,ShinToyama-guchi,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x4B,東富山,Higashitoyama,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
-0,0x09,0x4C,水桥,Mizukawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x4C,水橋,Mizukawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x4D,滑川,Wakakawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
-0,0x09,0x4E,东滑川,Higashiwakakawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
+0,0x09,0x4E,東滑川,Higashiwakakawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x4F,魚津,Uozu,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x50,黒部,Kurobe,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
 0,0x09,0x5C,糸魚川,Itoigawa,北陸本,Hokurikuhon,西日本旅客鉄道,JR West
@@ -1569,7 +1569,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x26,0x4C,安浦,Yasuura,呉,Kure,西日本旅客鉄道,JR West
 0,0x26,0x4D,安登,Ato,呉,Kure,西日本旅客鉄道,JR West
 0,0x26,0x4E,安芸川尻,Akikawajiri,呉,Kure,西日本旅客鉄道,JR West
-0,0x26,0x4F,仁万,Nima,呉,Kure,西日本旅客鉄道,JR West
+0,0x26,0x4F,仁方,Nigata,呉,Kure,西日本旅客鉄道,JR West
 0,0x26,0x50,広,Hiro,呉,Kure,西日本旅客鉄道,JR West
 0,0x26,0x51,新広,Shinhiro,呉,Kure,西日本旅客鉄道,JR West
 0,0x26,0x52,安芸阿賀,Akiaga,呉,Kure,西日本旅客鉄道,JR West
@@ -2111,17 +2111,17 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x44,0x0B,坂祝,Sakahogi,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x0C,美濃太田,Minoōta,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x14,白川口,Shirakawaguchi,高山本,KōYamamoto,東海旅客鉄道,JR Central
-0,0x44,0x15,鹫原号志站,SignalStation,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x15,鷲原信号場,SignalStation,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x16,下油井,Shimoyui,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x17,飛騨金山,HidaKanayama,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x18,福来号志站,SignalStation,高山本,KōYamamoto,東海旅客鉄道,JR Central
-0,0x44,0x19,烧石,Yakeishi,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x19,焼石,Yakeishi,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x1A,少野号志站,SignalStation,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x1B,下呂,Gero,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x1C,禅昌寺,Zenshoji,高山本,KōYamamoto,東海旅客鉄道,JR Central
-0,0x44,0x1D,飞驒萩原,Hida-Hagiwara,高山本,KōYamamoto,東海旅客鉄道,JR Central
-0,0x44,0x1E,上吕,Joro,高山本,KōYamamoto,東海旅客鉄道,JR Central
-0,0x44,0x1F,飞驒宫田,Hida-Miyada,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x1D,飛騨萩原,Hida-Hagiwara,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x1E,上呂,Joro,高山本,KōYamamoto,東海旅客鉄道,JR Central
+0,0x44,0x1F,飛騨宮田,Hida-Miyada,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x20,飛騨小坂,Hidaosaka,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x21,渚,Nagisa,高山本,KōYamamoto,東海旅客鉄道,JR Central
 0,0x44,0x22,久々野,Kuguno,高山本,KōYamamoto,東海旅客鉄道,JR Central
@@ -2778,10 +2778,10 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0x82,0x46,芝浦ふ頭,Shibaura-futo,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
 0,0x82,0x48,お台場海浜公園,Odaiba-kaihinkoen,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
 0,0x82,0x49,台場,Daiba,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
-0,0x82,0x4A,船の科学館,Funenokagakukan,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
+0,0x82,0x4A,東京国際クルーズターミナル,Tokyo International Cruise Terminal,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
 0,0x82,0x4B,テレコムセンター,Telecom Center,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
 0,0x82,0x4C,青海,Aomi,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
-0,0x82,0x4E,国際展示場正門,Kokusaitenji-baseimon,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
+0,0x82,0x4E,東京ビッグサイト,Tokyo Big Sight,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
 0,0x82,0x4F,有明,Ariake,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
 0,0x82,0x50,有明テニスの森,Ariake-tennis-no-mori,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
 0,0x82,0x52,市場前,Shijo-mae,東京臨海新交通臨海,Tokyo Waterfront New Transit,ゆりかもめ,Yurikamome
@@ -3562,7 +3562,7 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0xD0,0x35,長津田,Nagatsuta,東急田園都市,Tōkyūdenenmiyakoshi,東京急行電鉄,Tokyu
 0,0xD0,0x37,つくし野,Tsukushino,東急田園都市,Tōkyūdenenmiyakoshi,東京急行電鉄,Tokyu
 0,0xD0,0x39,すずかけ台,Suzukakedai,東急田園都市,Tōkyūdenenmiyakoshi,東京急行電鉄,Tokyu
-0,0xD0,0x3B,南町田,Minami-machida,東急田園都市,Tōkyūdenenmiyakoshi,東京急行電鉄,Tokyu
+0,0xD0,0x3B,南町田グランベリーパーク,Minami-machida Grandberry Park,東急田園都市,Tōkyūdenenmiyakoshi,東京急行電鉄,Tokyu
 0,0xD0,0x3D,つきみ野,Tsukimino,東急田園都市,Tōkyūdenenmiyakoshi,東京急行電鉄,Tokyu
 0,0xD0,0x3F,中央林間,Chuo-Rinkan,東急田園都市,Tōkyūdenenmiyakoshi,東京急行電鉄,Tokyu
 0,0xD1,0x02,五反田,Gotanda,東急池上,TōkyūIkegami,東京急行電鉄,Tokyu
@@ -3625,12 +3625,12 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0xD5,0x11,八丁畷,Hatcho-nawate,本,Hon,京浜急行電鉄,Keikyu
 0,0xD5,0x12,鶴見市場,Tsurumi-ichiba,本,Hon,京浜急行電鉄,Keikyu
 0,0xD5,0x13,京急鶴見,Keikyu-tsurumi,本,Hon,京浜急行電鉄,Keikyu
-0,0xD5,0x14,花月園前,Kagetsuen-mae,本,Hon,京浜急行電鉄,Keikyu
+0,0xD5,0x14,花月総持寺,Kagetsu-sōjiji,本,Hon,京浜急行電鉄,Keikyu
 0,0xD5,0x15,生麦,Namamugi,本,Hon,京浜急行電鉄,Keikyu
 0,0xD5,0x16,京急新子安,Keikyu-shinkoyasu,本,Hon,京浜急行電鉄,Keikyu
 0,0xD5,0x17,子安,Koyasu,本,Hon,京浜急行電鉄,Keikyu
 0,0xD5,0x18,神奈川新町,Kanagawa-shimmachi,本,Hon,京浜急行電鉄,Keikyu
-0,0xD5,0x19,仲木戸,Nakakido,本,Hon,京浜急行電鉄,Keikyu
+0,0xD5,0x19,京急東神奈川,Keikyū Higashi-kanagawa,本,Hon,京浜急行電鉄,Keikyu
 0,0xD5,0x1A,神奈川,Kanagawa,本,Hon,京浜急行電鉄,Keikyu
 0,0xD5,0x1B,横浜,Yokohama,本,Hon,京浜急行電鉄,Keikyu
 0,0xD5,0x1C,戸部,Tobe,本,Hon,京浜急行電鉄,Keikyu
@@ -3662,13 +3662,13 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0xD6,0x03,大鳥居,Otorii,空港,Kūkō,京浜急行電鉄,Keikyu
 0,0xD6,0x04,穴守稲荷,Anamori-inari,空港,Kūkō,京浜急行電鉄,Keikyu
 0,0xD6,0x05,天空橋,Tenkubashi,空港,Kūkō,京浜急行電鉄,Keikyu
-0,0xD6,0x06,国際ターミナル駅(仮称),International Terminal Station ( tentative),空港,Kūkō,京浜急行電鉄,Keikyu
-0,0xD6,0x06,羽田空港国際線ターミナル,Haneda Airport International Terminal,空港,Kūkō,京浜急行電鉄,Keikyu
-0,0xD6,0x07,羽田空港,Hanedakūkō,空港,Kūkō,京浜急行電鉄,Keikyu
-0,0xD6,0x07,羽田空港,Hanedakūkō,空港,Kūkō,京浜急行電鉄,Keikyu
-0,0xD6,0x07,羽田空港,Hanedakūkō,空港,Kūkō,京浜急行電鉄,Keikyu
-0,0xD6,0x07,羽田空港国内線ターミナル,Haneda Airport Domestic Terminal,空港,Kūkō,京浜急行電鉄,Keikyu
-0,0xD6,0x07,羽田空港,Hanedakūkō,空港,Kūkō,京浜急行電鉄,Keikyu
+0,0xD6,0x06,羽田空港第3ターミナル,Haneda Airport Terminal 3,空港,Kūkō,京浜急行電鉄,Keikyu
+0,0xD6,0x06,羽田空港第3ターミナル,Haneda Airport Terminal 3,空港,Kūkō,京浜急行電鉄,Keikyu
+0,0xD6,0x07,羽田空港第1・第2ターミナル,Haneda Airport Terminal 1·2,空港,Kūkō,京浜急行電鉄,Keikyu
+0,0xD6,0x07,羽田空港第1・第2ターミナル,Haneda Airport Terminal 1·2,空港,Kūkō,京浜急行電鉄,Keikyu
+0,0xD6,0x07,羽田空港第1・第2ターミナル,Haneda Airport Terminal 1·2,空港,Kūkō,京浜急行電鉄,Keikyu
+0,0xD6,0x07,羽田空港第1・第2ターミナル,Haneda Airport Terminal 1·2,空港,Kūkō,京浜急行電鉄,Keikyu
+0,0xD6,0x07,羽田空港第1・第2ターミナル,Haneda Airport Terminal 1·2,空港,Kūkō,京浜急行電鉄,Keikyu
 0,0xD7,0x01,京急川崎,Keikyu-kawasaki,大師,Daishi,京浜急行電鉄,Keikyu
 0,0xD7,0x02,港町,Minatocho,大師,Daishi,京浜急行電鉄,Keikyu
 0,0xD7,0x03,鈴木町,Suzukicho,大師,Daishi,京浜急行電鉄,Keikyu
@@ -4119,11 +4119,11 @@ region_code,line_code,station_code,name,name_en,line,line_en,oper,oper_en
 0,0xFA,0x07,整備場,Seibi-ba,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
 0,0xFA,0x08,羽田,Haneda,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
 0,0xFA,0x09,天空橋,Tenkubashi,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
-0,0xFA,0x0A,国際線ターミナルビル,International Terminal Building,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
-0,0xFA,0x0A,羽田空港国際線ビル,Haneda Airport International Building,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
+0,0xFA,0x0A,羽田空港第3ターミナル,Haneda Airport Terminal 3,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
+0,0xFA,0x0A,羽田空港第3ターミナル,Haneda Airport Terminal 3,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
 0,0xFA,0x0B,新整備場,Shinseibi-ba,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
-0,0xFA,0x0C,羽田空港第1ビル,Haneda Airport Building No. 1,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
-0,0xFA,0x0D,羽田空港第2ビル,Haneda Airport Terminal 2,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
+0,0xFA,0x0C,羽田空港第1ターミナル,Haneda Airport Terminal 1,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
+0,0xFA,0x0D,羽田空港第2ターミナル,Haneda Airport Terminal 2,東京モノレール羽田,Tokyo Monorail,東京モノレール,Tokyo Monorail
 0,0xFB,0x01,大船,Ofuna,江の島,Enoshima,湘南モノレール,Shonan Monorail
 0,0xFB,0x03,富士見町,Fujimichō,江の島,Enoshima,湘南モノレール,Shonan Monorail
 0,0xFB,0x05,湘南町屋,Shōnanmachiya,江の島,Enoshima,湘南モノレール,Shonan Monorail
